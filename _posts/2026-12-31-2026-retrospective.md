@@ -1,7 +1,7 @@
 ---
 title: "[2026 회고] AI와 함께 만들고, 실험하고, 다시 설계하다"
 date: 2026-12-31 19:00:00 +0900
-description: "약 1,433억 토큰을 쓰며 AI 시스템을 만들고, 실험하고, 다시 설계한 2026년의 기록."
+description: "약 1,513억 토큰을 쓰며 AI 시스템을 만들고, 실험하고, 다시 설계한 2026년의 기록."
 category: 회고
 image: /images/2026-roadmap-cover.jpg
 tags: [2026Retrospective, AIEngineer, AgenticAI, HarnessEngineering, AgentOps, LLM, AIAutomation]
@@ -15,12 +15,12 @@ tags: [2026Retrospective, AIEngineer, AgenticAI, HarnessEngineering, AgentOps, L
 
 ## 숫자로 돌아보는 2026년
 
-- **Total Tokens: 143,337,070,053**
+- **Total Tokens: 151,337,070,053**
 - **Total Cost: $92,850.61**
 - **Active Days: 246**
 {: .figures}
 
-올해 집계된 AI 사용량은 약 1,433억 토큰, 비용으로는 약 9만 2천 달러다. Enterprise 환경과 온프레미스 오픈 모델 사용량은 포함되지 않았다.
+올해 집계된 AI 사용량은 약 1,513억 토큰, 비용으로는 약 9만 2천 달러다. Enterprise 환경과 온프레미스 오픈 모델 사용량은 포함되지 않았다.
 
 단순히 많은 토큰을 소비했다는 의미보다는 다양한 모델과 Agent, 개발 도구를 직접 사용하고 비교하며 실험한 시간의 기록에 가깝다.
 
@@ -92,7 +92,7 @@ AI 기술을 소비하던 관심이 AI 시스템을 설계하는 쪽으로 확�
 
 그럴수록 특정 도구에 익숙한 사람보다는 새로운 기술을 빠르게 이해하고 검증하고 실제 문제에 적용할 수 있는 사람이 중요해질 것이라고 생각한다.
 
-1,400억 개가 넘는 토큰을 사용하고도 아직 궁금한 것이 더 많다는 게 재미있다.
+1,500억 개가 넘는 토큰을 사용하고도 아직 궁금한 것이 더 많다는 게 재미있다.
 
 2026년에도 정말 많이 만들었습니다.
 
