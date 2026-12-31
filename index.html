@@ -82,12 +82,10 @@ wide: true
   {% endfor %}</div>
 </section>
 
-<section class="wrap split" id="blog">
+<section class="wrap" id="blog">
   <h2>요즘 쓴 글</h2>
-  <div>
-    <ul class="list">{% for post in site.posts limit:3 %}<li><a href="{{ post.url }}"><b>{{ post.title }}</b>{{ post.description }}</a></li>{% endfor %}</ul>
-    <p class="all"><a class="button weak" href="/blog/">글 전체 보기</a></p>
-  </div>
+  <div class="articles">{% for post in site.posts limit:3 %}{% include article.html post=post %}{% endfor %}</div>
+  <p class="all"><a class="button weak" href="/blog/">글 전체 보기</a></p>
 </section>
 
 <section class="closing" id="contact">

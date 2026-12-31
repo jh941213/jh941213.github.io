@@ -1,0 +1,8 @@
+<a class="article" href="{{ include.post.url }}">
+  <span class="article-text">
+    <span class="chips">{% if include.post.category %}<span class="chip blue">{{ include.post.category }}</span>{% endif %}<span class="chip">{{ include.post.date | date: "%Y. %-m. %-d." }}</span></span>
+    <strong>{{ include.post.title }}</strong>
+    <span class="desc">{{ include.post.description }}</span>
+  </span>
+  {% if include.post.image %}<img src="{{ include.post.image }}" alt="" width="1600" height="900" loading="lazy">{% endif %}
+</a>

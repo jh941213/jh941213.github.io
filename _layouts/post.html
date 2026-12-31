@@ -1,22 +1,22 @@
 ---
 layout: default
 ---
+{% assign minutes = content | strip_html | strip_newlines | size | divided_by: 500 | plus: 1 %}
 <article>
+  {% if page.image %}<img class="cover" src="{{ page.image }}" alt="" width="1600" height="900">{% endif %}
   <header class="post-header">
     <h1>{{ page.title }}</h1>
-    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time>
+    {% if page.tags.size > 0 %}<ul class="chips" aria-label="태그">{% for tag in page.tags %}<li class="chip">#{{ tag }}</li>{% endfor %}</ul>{% endif %}
+    <p class="byline"><b>김재현</b> · Applied AI Engineer</p>
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time> · {{ minutes }}분 분량</p>
   </header>
   <div class="prose">
 {{ content }}
   </div>
-  {% if page.tags.size > 0 %}
-  <ul class="tags" aria-label="태그">
-    {% for tag in page.tags %}<li>#{{ tag }}</li>{% endfor %}
-  </ul>
-  {% endif %}
 </article>
+{% include writer.html %}
 <nav class="post-nav" aria-label="글 이동">
-  {% if page.previous %}<a href="{{ page.previous.url }}">이전 글: {{ page.previous.title }}</a>{% endif %}
-  {% if page.next %}<a href="{{ page.next.url }}">다음 글: {{ page.next.title }}</a>{% endif %}
-  <a href="/blog/">글 목록</a>
+  {% if page.previous %}<a href="{{ page.previous.url }}"><span>이전 글</span>{{ page.previous.title }}</a>{% endif %}
+  {% if page.next %}<a href="{{ page.next.url }}"><span>다음 글</span>{{ page.next.title }}</a>{% endif %}
+  <a class="button weak" href="/blog/">글 목록</a>
 </nav>
