@@ -1,6 +1,7 @@
     <article class="card">
       <img src="{{ include.p.image }}" alt="" width="1600" height="900" loading="lazy">
       <div>
+        {% if include.p.logo %}<img class="client" src="{{ include.p.logo }}" alt="{{ include.p.logo_alt }}" width="{{ include.p.logo_w }}" height="{{ include.p.logo_h }}">{% endif %}
         <h3>{{ include.p.name }}</h3>
         <p class="summary">{{ include.p.summary }}</p>
         <ol class="path">{% for f in include.p.flow %}<li>{{ f }}</li>{% endfor %}</ol>

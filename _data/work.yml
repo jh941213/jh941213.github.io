@@ -114,8 +114,12 @@
   role: Agent 개발, 운영
   period: 2025.08 – 2025.12
   tech: [AI Agent, 테스트 자동화]
-- name: 금융권 AI Studio
-  summary: 금융권에서 AI를 만들고 관리하는 플랫폼
+- name: 신한은행 AI Studio
+  logo: /images/logo-shinhan.png
+  logo_alt: 신한은행
+  logo_w: 92
+  logo_h: 22
+  summary: 은행에서 AI를 만들고 관리하는 플랫폼
   image: /images/c-bank.jpg
   flow: [SDK, 메시지 처리, 메타데이터 관리]
   did:
