@@ -29,5 +29,8 @@
 {{ content }}
   </main>
   <footer class="site-footer"><span>© {{ site.time | date: "%Y" }} 김재현</span> <a href="https://github.com/jh941213">GitHub</a> <a href="https://www.linkedin.com/in/kjh941213/">LinkedIn</a></footer>
+  {%- if site.goatcounter and site.goatcounter != "" %}
+  <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  {%- endif %}
 </body>
 </html>

@@ -8,6 +8,8 @@ author:
   name: 김재현
   url: https://github.com/jh941213
 permalink: /blog/:title/
+# GoatCounter 사이트 코드 (비워 두면 방문 집계를 하지 않음)
+goatcounter: ""
 plugins:
   - jekyll-seo-tag
 defaults:
