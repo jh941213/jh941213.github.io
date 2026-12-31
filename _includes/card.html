@@ -1,11 +1,10 @@
     <article class="card">
       <img src="{{ include.p.image }}" alt="" width="1600" height="900" loading="lazy">
       <div>
-        {% if include.p.logo %}<img class="client" src="{{ include.p.logo }}" alt="{{ include.p.logo_alt }}" width="{{ include.p.logo_w }}" height="{{ include.p.logo_h }}">{% endif %}
         <h3>{{ include.p.name }}</h3>
         <p class="summary">{{ include.p.summary }}</p>
         <ol class="path">{% for f in include.p.flow %}<li>{{ f }}</li>{% endfor %}</ol>
         <ul class="did">{% for d in include.p.did %}<li>{{ d }}</li>{% endfor %}</ul>
-        <dl>{% if include.p.client %}<dt>고객사</dt><dd>{{ include.p.client | escape }}</dd>{% endif %}{% if include.p.role %}<dt>역할</dt><dd>{{ include.p.role }}</dd>{% endif %}{% if include.p.period %}<dt>기간</dt><dd>{{ include.p.period }}</dd>{% endif %}{% if include.p.with %}<dt>모임</dt><dd>{{ include.p.with }}</dd>{% else %}<dt>기술</dt><dd>{% include tech.html list=include.p.tech %}</dd>{% endif %}</dl>
+        <dl>{% if include.p.client %}<dt>고객사</dt><dd>{% include client.html p=include.p %}</dd>{% endif %}{% if include.p.role %}<dt>역할</dt><dd>{{ include.p.role }}</dd>{% endif %}{% if include.p.period %}<dt>기간</dt><dd>{{ include.p.period }}</dd>{% endif %}{% if include.p.with %}<dt>모임</dt><dd>{{ include.p.with }}</dd>{% else %}<dt>기술</dt><dd>{% include tech.html list=include.p.tech %}</dd>{% endif %}</dl>
       </div>
     </article>

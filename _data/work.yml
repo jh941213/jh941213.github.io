@@ -1,6 +1,7 @@
 - name: AI Makers
   big: true
-  client: KT ds (사내)
+  client: [ktds]
+  client_note: 사내
   summary: 에이전트가 분석부터 개발까지, 서비스를 만들어 주는 노코드 빌더
   image: /images/w-makers.jpg
   why: 만들고 싶은 서비스는 있는데 개발이 막막한 순간이 많아요. 빌더에서 원하는 것을 정하면, 에이전트가 이어받아 실제로 쓸 수 있는 서비스까지 완성해요.
@@ -16,7 +17,8 @@
   tech: [No-code Builder, Multi-Agent, Azure]
 - name: AI Native Migration
   big: true
-  client: "KT ds (사내)"
+  client: [ktds]
+  client_note: 사내
   summary: 사내 시스템을 Microsoft Azure로 옮기는 일도 에이전트와 함께
   image: /images/w-migrate.jpg
   why: 서버만 옮긴다고 끝나지 않아요. 애플리케이션의 설정과 구조, 보안 요건까지 함께 살펴야 해서, 그 기준을 아는 에이전트 스킬부터 만들었어요.
@@ -34,7 +36,7 @@
   tech: [Azure, AI Agent Skills, Cloud Migration]
 - name: AgentOps 플랫폼
   big: true
-  client: "KT, KT ds"
+  client: [kt, ktds]
   summary: 에이전트가 무슨 일을 하는지 보고, 재고, 고치는 플랫폼
   image: /images/w-ops.jpg
   why: 에이전트는 만드는 것보다 운영이 어려워요. 어디서 느려졌는지, 토큰을 얼마나 썼는지, 답이 왜 틀렸는지 보이지 않으면 고칠 수 없으니까요.
@@ -52,7 +54,7 @@
   period: 2026.01 – 현재
   tech: [OpenTelemetry, ClickHouse, Loki, Grafana, Tempo, Mimir, MCP]
 - name: Agent Store
-  client: "KT, KT ds"
+  client: [kt, ktds]
   summary: 에이전트가 쓸 도구와 스킬을 모으고 연결하는 곳
   image: /images/c-store.jpg
   flow: [도구 등록, 게이트웨이 연결, 에이전트 사용]
@@ -63,7 +65,8 @@
   period: 2026.01 – 현재
   tech: [MCP, API Gateway, AI Gateway]
 - name: KT ds 해커톤 AgentOps
-  client: "KT ds (사내)"
+  client: [ktds]
+  client_note: 사내
   summary: 해커톤의 AI 활용을 실시간으로 보여 주는 플랫폼
   image: /images/c-hack.jpg
   flow: [사용량 수집, 프로젝트 평가, 하이라이트 중계]
@@ -75,7 +78,8 @@
   period: 2026.11 – 현재
   tech: [OpenTelemetry, ClickHouse]
 - name: AI Native 확산
-  client: "KT, KT 그룹사"
+  client: [kt]
+  client_note: 그룹사
   summary: 더 많은 동료가 AI로 일하도록 돕는 활동
   image: /images/c-native.jpg
   flow: [공통 Agent, 거버넌스, 사내 강의]
@@ -87,7 +91,8 @@
   period: 2026.01 – 현재
   tech: [공통 Agent, AgentOps, Governance]
 - name: AI RISK Finder
-  client: "KT ds (사내)"
+  client: [ktds]
+  client_note: 사내
   summary: 제안서와 계약 문서의 위험 요소를 찾는 에이전트
   image: /images/c-risk.jpg
   flow: [문서 비교, 독소조항 검출, 리스크 정리]
@@ -98,7 +103,7 @@
   period: 2026.01 – 현재
   tech: [AI Agent, RAG]
 - name: DevAI SWEP
-  client: "KT"
+  client: [kt]
   summary: 분석부터 테스트까지 돕는 개발 자동화 플랫폼
   image: /images/c-dev.jpg
   flow: [요구 분석, 시나리오 작성, QA]
@@ -110,23 +115,19 @@
   period: 2025.08 – 2025.12
   tech: [AI Agent, 테스트 자동화]
 - name: 신한은행 AI Studio
-  logo: /images/logo-shinhan.png
-  logo_alt: 신한은행
-  logo_w: 92
-  logo_h: 22
-  client: "신한은행"
+  client: [shinhan]
   summary: 은행에서 AI를 만들고 관리하는 플랫폼
   image: /images/c-bank.jpg
   flow: [SDK, 메시지 처리, 메타데이터 관리]
   did:
     - 사용자 SDK와 RabbitMQ 컨슈머, 배치·동기화 로직을 개발했어요
     - FastAPI로 피처스토어와 메타데이터 수집 API를 만들었어요
-    - Spring으로 프롬프트 메타관리 기능을 구현했어요
+    - Spring Boot로 프롬프트 메타관리와 게시판을 개발했어요
   role: 백엔드 개발
   period: 2024.11 – 2025.05
-  tech: [FastAPI, Spring, RabbitMQ, Vertica]
+  tech: [FastAPI, Spring Boot, RabbitMQ, Vertica]
 - name: VisionAI 중고폰 등급 분석
-  client: "KT m&s"
+  client: [ktmns]
   summary: 사진으로 중고폰 등급을 판별하는 AI
   image: /images/c-vision.jpg
   flow: [객체 탐지, 이미지 분류, 등급 판별]

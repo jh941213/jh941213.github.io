@@ -45,7 +45,7 @@ wide: true
     <div class="flag-features">{% for f in cs.features %}<section><h4>{{ f.name }}</h4><p>{{ f.text }}</p></section>{% endfor %}</div>
     <div class="flag-row"><h4>자료 하나로 만드는 15가지</h4><ul class="outputs">{% for o in cs.outputs %}<li>{{ o }}</li>{% endfor %}</ul></div>
     <div class="flag-row"><h4>Azure Native 구조</h4><ul class="stack">{% for t in cs.stack %}<li><b>{{ t.name }}</b>{% include tech.html list=t.with %}</li>{% endfor %}</ul></div>
-    <div class="flag-row"><h4>고객사</h4><p>{{ cs.client }}</p></div>
+    <div class="flag-row"><h4>고객사</h4>{% include client.html p=cs %}</div>
     <div class="flag-row"><h4>맡은 일</h4><p>{{ cs.role }}<br>{{ cs.period }}</p></div>
   </article>
   {% for p in site.data.work %}{% if p.big %}
@@ -54,7 +54,7 @@ wide: true
     <div class="case-intro"><h3>{{ p.name }}</h3><p class="summary">{{ p.summary }}</p><p class="why">{{ p.why }}</p></div>
     <ol class="flow">{% for f in p.flow %}<li><b>{{ f.step }}</b>{{ f.with }}</li>{% endfor %}</ol>
     <ul class="did">{% for d in p.did %}<li>{{ d }}</li>{% endfor %}</ul>
-    <dl>{% if p.client %}<dt>고객사</dt><dd>{{ p.client | escape }}</dd>{% endif %}{% if p.role %}<dt>역할</dt><dd>{{ p.role }}</dd>{% endif %}{% if p.period %}<dt>기간</dt><dd>{{ p.period }}</dd>{% endif %}<dt>기술</dt><dd>{% include tech.html list=p.tech %}</dd></dl>
+    <dl>{% if p.client %}<dt>고객사</dt><dd>{% include client.html p=p %}</dd>{% endif %}{% if p.role %}<dt>역할</dt><dd>{{ p.role }}</dd>{% endif %}{% if p.period %}<dt>기간</dt><dd>{{ p.period }}</dd>{% endif %}<dt>기술</dt><dd>{% include tech.html list=p.tech %}</dd></dl>
   </article>
   {% endif %}{% endfor %}
   <div class="cards">
@@ -111,11 +111,21 @@ wide: true
     <img src="/images/talk.jpg" alt="" width="1536" height="1024" loading="lazy">
     <div><h2>배운 건<br>나눠요</h2><p>발표하고, 심사하고, 멘토링하며<br>함께 성장하고 있어요.</p></div>
   </div>
-  <div class="talks">
-    {% for y in site.data.talks %}{% for r in y.rows %}
-    <article><p><span class="chip blue">{{ r.role }}</span><span class="chip">{{ y.year }}</span></p><h3>{{ r.name }}</h3><p class="org">{{ r.org }}</p></article>
-    {% endfor %}{% endfor %}
+  {% for g in site.data.talks %}
+  <h3 class="talks-title">{{ g.title }}</h3>
+  <div class="talks{% if g.compact %} compact{% endif %}">
+    {% for r in g.rows %}
+    <article{% if r.size %} class="{{ r.size }}"{% endif %}>
+      <p class="orgs">{% for l in r.logos %}<img src="/images/org/{{ l }}" alt="" loading="lazy">{% endfor %}{% if r.mark %}<b>{{ r.mark }}</b>{% endif %}</p>
+      <div>
+        <h4>{{ r.name }}</h4>
+        <p class="org">{{ r.org }}</p>
+        <p class="when"><span>{{ r.role }}</span>{{ r.year }}{% if r.result %}<em>{{ r.result }}</em>{% endif %}</p>
+      </div>
+    </article>
+    {% endfor %}
   </div>
+  {% endfor %}
 </section>
 
 <section class="wrap" id="blog">

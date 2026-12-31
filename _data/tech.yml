@@ -21,6 +21,6 @@ MCP: mcp
 LangGraph: langgraph
 LangChain: langchain
 Langfuse: langfuse
-Spring: spring
+Spring Boot: spring
 RabbitMQ: rabbitmq
 Rust: rust

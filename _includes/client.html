@@ -1,0 +1,1 @@
+<span class="clients">{% for c in include.p.client %}{% assign logo = site.data.clients[c] %}<img src="{{ logo.src }}" alt="{{ logo.name | escape }}" loading="lazy">{% endfor %}{% if include.p.client_note %}<small>{{ include.p.client_note }}</small>{% endif %}</span>
