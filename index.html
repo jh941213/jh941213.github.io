@@ -6,14 +6,14 @@ wide: true
 ---
 <section class="hero">
   <picture>
-    <source media="(max-width: 52rem)" srcset="/images/scene-m.webp" width="1024" height="1536">
-    <img src="/images/scene.webp" alt="깃발을 향해 계단을 오르는 작은 로봇" width="1536" height="1024">
+    <source media="(max-width: 52rem)" srcset="/images/dawn-m.jpg" width="1024" height="1536">
+    <img src="/images/dawn.jpg" alt="해 뜨는 구름 위, 유리 계단 앞에 선 작은 로봇" width="1536" height="1024">
   </picture>
   <div class="hero-text">
-    <h1>김재현</h1>
     <p class="role">Applied AI Engineer</p>
-    <p class="lead">어제보다 한 걸음 더,<br>멈추지 않고 배우고 만들고 나눠요.</p>
-    <p class="actions"><a class="button" href="mailto:kjh941213@naver.com">kjh941213@naver.com</a><a class="button weak" href="https://github.com/jh941213">GitHub</a><a class="button weak" href="https://www.linkedin.com/in/kjh941213/">LinkedIn</a></p>
+    <h1>김재현</h1>
+    <p class="lead"><span>어제보다 한 걸음 더,</span> <span>멈추지 않고 배우고 만들고 나눠요</span></p>
+    <p class="actions"><a class="button white" href="mailto:hyun030508@gmail.com">hyun030508@gmail.com</a><a class="button glass" href="https://github.com/jh941213">GitHub</a><a class="button glass" href="https://www.linkedin.com/in/kjh941213/">LinkedIn</a></p>
   </div>
 </section>
 
@@ -21,19 +21,49 @@ wide: true
 <section class="wrap bento" id="about">
   <article class="story">
     <h2>만드는 걸 좋아하던 아이가<br>지금은 AI를 만들어요</h2>
-    <p>제가 만든 기술이 모두와 공유되고 연결되어 더 큰 가치를 만들 때 가장 보람을 느껴요. 동료들과 솔직하게 이야기하며 함께 자라는 걸 좋아하고, 작곡, 공예, 조향에서 영감을 얻어요.</p>
+    <p>제가 만든 기술이 모두와 공유되고 연결되어 더 큰 가치를 만들 때 가장 보람을 느껴요. 동료들과 솔직하게 이야기하며 함께 자라는 걸 좋아해요. 작곡, 공예, 조향까지 다양한 경험을 했어요.</p>
   </article>
   <article class="jobs">
-    <h3>KT ds</h3><p>Applied AI Engineer<br>2024.05 – 현재</p>
-    <h3>WIZnet</h3><p>AI Engineer<br>2023.05 – 2024.05</p>
+    <div><img src="/images/logo-ktds.png" width="92" height="41" alt="KT ds"><p>Applied AI Engineer<br>2024.05 – 현재</p></div>
+    <div><img src="/images/logo-wiznet.svg" width="166" height="56" alt="WIZnet"><p>AI Engineer<br>2023.05 – 2024.05</p></div>
   </article>
   <a class="count" href="#awards"><span>수상</span><b>{{ site.data.awards.size }}번</b><img src="/images/trophy.webp" alt="" width="700" height="700"></a>
   <a class="count" href="#talks"><span>발표, 심사, 멘토링</span><b>{{ shared }}번</b><img src="/images/mega.webp" alt="" width="700" height="700"></a>
-  <article class="count"><span>가짜연구소</span><b>빌더, 리더</b><img src="/images/team.webp" alt="" width="1000" height="1000"></article>
+  <article class="count crew"><span>지금 활동 중</span><b>Codex Community<br>Korea Crew</b><img src="/images/team.webp" alt="" width="1000" height="1000"></article>
+</section>
+
+<section class="wrap" id="work">
+  <h2>일에서는<br>이런 AI를 만들어요</h2>
+  {% for p in site.data.work %}
+  <article class="project">
+    <img class="project-cover" src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">
+    <div class="project-body">
+      <div>
+        <h3>{{ p.name }}</h3>
+        <p class="summary">{{ p.summary }}</p>
+        <p class="why">{{ p.why }}</p>
+      </div>
+      <div>
+        <ul class="did">{% for d in p.did %}<li>{{ d }}</li>{% endfor %}</ul>
+        <dl>
+          <dt>역할</dt><dd>{{ p.role }}</dd>
+          <dt>기간</dt><dd>{{ p.period }}</dd>
+          <dt>기술</dt><dd>{{ p.tech | join: ", " }}</dd>
+        </dl>
+      </div>
+    </div>
+    <ol class="flow">{% for f in p.flow %}<li><b>{{ f.step }}</b>{{ f.with }}</li>{% endfor %}</ol>
+  </article>
+  {% endfor %}
+  <div class="skills">
+    <article><img src="/images/team.webp" alt="" width="1000" height="1000" loading="lazy"><h3>Multi-Agent</h3><p>여러 에이전트가 역할을 나누고 MCP 도구를 연결해 함께 일하게 했어요.</p></article>
+    <article><img src="/images/fin.webp" alt="" width="700" height="700" loading="lazy"><h3>금융권 AI 플랫폼</h3><p>사용자 SDK, 메시지 처리, 피처스토어 API와 프롬프트 관리 기능을 개발했어요.</p></article>
+    <article><img src="/images/risk.webp" alt="" width="1000" height="1000" loading="lazy"><h3>AI RISK Finder</h3><p>위험 요소를 찾아 주는 AI Agent를 개발했어요.</p></article>
+  </div>
 </section>
 
 <section class="wrap" id="projects">
-  <h2>직접 만든<br>프로젝트예요</h2>
+  <h2>회사 밖에서도<br>계속 만들어요</h2>
   {% for p in site.data.projects %}
   <article class="project">
     <img class="project-cover" src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">
@@ -41,7 +71,7 @@ wide: true
       <div>
         <h3>{{ p.name }}</h3>
         <p class="summary">{{ p.summary }}</p>
-        <p class="result"><b>{{ p.result }}</b>{{ p.result_note }}</p>
+        {% if p.result %}<p class="result"><b>{{ p.result }}</b>{{ p.result_note }}</p>{% endif %}
         {% if p.url %}<p><a class="button weak" href="{{ p.url }}">코드 보기</a></p>{% endif %}
       </div>
       <div>
@@ -58,27 +88,21 @@ wide: true
   {% endfor %}
 </section>
 
-<section class="gray" id="work"><div class="wrap">
-  <h2>일에서는<br>이런 AI를 만들어요</h2>
-  <div class="skills">
-    <article><h3>AgentOps</h3><p>에이전트의 로그와 토큰, 호출 흐름을 모아 한눈에 보이게 해요.</p><img src="/images/ops.webp" alt="" width="1000" height="1000" loading="lazy"></article>
-    <article><h3>Multi-Agent</h3><p>역할을 나누고 도구를 연결해 복잡한 일도 끝까지 해내게 해요.</p><img src="/images/team.webp" alt="" width="1000" height="1000" loading="lazy"></article>
-    <article><h3>문서와 콘텐츠 AI</h3><p>긴 문서를 먼저 읽고 근거를 찾아 답하고, 새 콘텐츠로 바꿔요.</p><img src="/images/docs.webp" alt="" width="1000" height="1000" loading="lazy"></article>
-    <article><h3>AI RISK Finder</h3><p>위험 요소를 찾아 주는 AI Agent를 개발했어요.</p><img src="/images/risk.webp" alt="" width="1000" height="1000" loading="lazy"></article>
-  </div>
-</div></section>
-
 <section class="wrap split" id="awards">
   <h2>좋은 결과도<br>있었어요</h2>
   <ul class="list">{% for a in site.data.awards %}<li><span><b>{{ a.prize }}</b>{{ a.name }}</span><em>{{ a.year }}</em></li>{% endfor %}</ul>
 </section>
 
-<section class="wrap split" id="talks">
-  <h2>배운 건<br>나눠요</h2>
-  <div>{% for y in site.data.talks %}
-    <h3 class="year">{{ y.year }}</h3>
-    <ul class="list">{% for r in y.rows %}<li><span><b>{{ r.name }}</b>{{ r.org }}</span><em>{{ r.role }}</em></li>{% endfor %}</ul>
-  {% endfor %}</div>
+<section id="talks">
+  <div class="stage">
+    <img src="/images/talk.jpg" alt="" width="1536" height="1024" loading="lazy">
+    <div><h2>배운 건<br>나눠요</h2><p>발표하고, 심사하고, 멘토링하며<br>함께 자라고 있어요.</p></div>
+  </div>
+  <div class="talks">
+    {% for y in site.data.talks %}{% for r in y.rows %}
+    <article><p><span class="chip blue">{{ r.role }}</span><span class="chip">{{ y.year }}</span></p><h3>{{ r.name }}</h3><p class="org">{{ r.org }}</p></article>
+    {% endfor %}{% endfor %}
+  </div>
 </section>
 
 <section class="wrap" id="blog">
@@ -92,7 +116,7 @@ wide: true
   <h2>같이 만들어 볼까요?</h2>
   <p>커피챗도, 협업 제안도 좋아요.</p>
   <ul class="contacts">
-    <li><a href="mailto:kjh941213@naver.com"><span>Email</span><b>kjh941213@naver.com</b></a></li>
+    <li><a href="mailto:hyun030508@gmail.com"><span>Email</span><b>hyun030508@gmail.com</b></a></li>
     <li><a href="https://github.com/jh941213"><span>GitHub</span><b>jh941213</b></a></li>
     <li><a href="https://www.linkedin.com/in/kjh941213/"><span>LinkedIn</span><b>kjh941213</b></a></li>
   </ul>

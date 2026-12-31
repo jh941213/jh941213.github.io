@@ -1,0 +1,33 @@
+- name: AgentOps 플랫폼
+  summary: 에이전트가 무슨 일을 하는지 보고, 재고, 고치는 플랫폼
+  image: /images/w-ops.jpg
+  why: 에이전트는 만드는 것보다 운영이 어려워요. 어디서 느려졌는지, 토큰을 얼마나 썼는지, 답이 왜 틀렸는지 보이지 않으면 고칠 수 없으니까요.
+  flow:
+    - { step: 수집, with: "OpenTelemetry, Tracing SDK" }
+    - { step: 저장, with: "ClickHouse, Loki, Mimir" }
+    - { step: 추적, with: "Tempo, Grafana" }
+    - { step: 평가, with: "Agent 기반 평가, 이슈 요약" }
+  did:
+    - 에이전트와 모델 호출을 따라가는 Tracing SDK를 개발했어요
+    - 로그, 메트릭, 분산 트레이스를 한곳에서 보는 관측 아키텍처를 설계했어요
+    - Copilot과 Claude Code의 사용 현황과 토큰 사용량을 모아 분석했어요
+    - Skills·MCP Registry와 MCP·AI Gateway로 에이전트가 쓸 도구를 등록하고 연결했어요
+  role: 아키텍처 설계, 플랫폼 개발
+  period: 2026.01 – 현재
+  tech: [OpenTelemetry, ClickHouse, Loki, Grafana, Tempo, Mimir, MCP]
+- name: Content Studio
+  summary: 문서를 넣으면 답과 요약, 발표 자료가 나오는 NotebookLM형 AI
+  image: /images/w-studio.jpg
+  why: 필요한 답은 이미 문서 안에 있는데, 읽고 정리해서 다시 자료로 만드는 데 시간이 다 가요. 그 과정을 한곳에서 끝내도록 만들었어요.
+  flow:
+    - { step: 문서, with: "올리고 이해하기" }
+    - { step: 질의응답, with: "문서를 근거로 답하기" }
+    - { step: 요약, with: "핵심만 정리하기" }
+    - { step: 콘텐츠, with: "PPTX 슬라이드 만들기" }
+  did:
+    - 문서 기반 질의응답과 요약, 콘텐츠 생성을 하나의 제품으로 개발했어요
+    - Azure Native 환경에 맞춰 구성하고 배포했어요
+    - 템플릿에 맞는 PPTX 슬라이드를 자동으로 만드는 기능을 추가했어요
+  role: 제품 개발
+  period: 2026.01 – 현재
+  tech: [Azure, RAG, LLM, PPTX 생성]
