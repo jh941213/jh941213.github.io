@@ -3,7 +3,7 @@ title: "2026 회고 — AI와 함께 만들고, 실험하고, 다시 설계하�
 date: 2026-12-31 19:00:00 +0900
 description: "약 1,433억 토큰을 쓰며 AI 시스템을 만들고, 실험하고, 다시 설계한 2026년의 기록."
 category: 회고
-image: /images/2026-retrospective.jpg
+image: /images/2026-roadmap-cover.jpg
 tags: [2026Retrospective, AIEngineer, AgenticAI, HarnessEngineering, AgentOps, LLM, AIAutomation]
 ---
 
@@ -28,7 +28,7 @@ tags: [2026Retrospective, AIEngineer, AgenticAI, HarnessEngineering, AgentOps, L
 
 ## 실제로 작동하는 AI 시스템 만들기
 
-![문서, 톱니바퀴, 방패, 계기판, 구름 블록을 하나로 잇는 로봇](/images/2026-system.jpg)
+![화이트보드에 그린 로드맵: RAG, Multi-Agent, AgentOps, Harness](/images/2026-roadmap-system.jpg)
 
 올해 가장 집중한 일이다.
 
@@ -48,7 +48,7 @@ AI가 코드를 작성하는 수준을 넘어 어떤 맥락과 규칙, 도구 �
 
 ## 만드는 것만큼 중요했던 실험
 
-![둥근 탁자에 모여 블록을 쌓으며 실험하는 로봇들](/images/2026-experiment.jpg)
+![노트북과 메모가 놓인 작업 테이블, 가운데 168명 · 21팀 카드](/images/2026-roadmap-experiment.jpg)
 
 다양한 오픈소스 프로젝트와 새로운 Agent 프레임워크를 살펴보고 실제 개발 환경에 적용하면서 장단점을 검증했다.
 
@@ -70,7 +70,7 @@ AI가 코드를 작성하는 수준을 넘어 어떤 맥락과 규칙, 도구 �
 
 ## 달라진 것
 
-![렌치를 들던 로봇이 설계도 앞에 선 모습](/images/2026-change.jpg)
+![노트에 적은 메모: 사용법에서 구조, 연결, 운영으로](/images/2026-roadmap-change.jpg)
 
 돌아보면 나 역시 많이 달라졌다.
 
@@ -84,7 +84,7 @@ AI 기술을 소비하던 관심이 AI 시스템을 설계하는 쪽으로 확�
 
 ## 2027년에도 직접 만들어 보기
 
-![배낭을 메고 해 뜨는 쪽으로 걸어가는 로봇](/images/2026-next.jpg)
+![2027 카드 뒤로 빈 카드가 이어지는 벽](/images/2026-roadmap-next.jpg)
 
 2027년에도 답은 직접 만들어 보는 데 있을 것 같다.
 
