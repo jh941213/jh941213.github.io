@@ -1,7 +1,6 @@
 - name: AI Makers
   big: true
   client: [ktds]
-  client_note: 사내
   summary: 에이전트가 분석부터 개발까지, 서비스를 만들어 주는 노코드 빌더
   image: /images/w-makers.jpg
   why: 만들고 싶은 서비스는 있는데 개발이 막막한 순간이 많아요. 빌더에서 원하는 것을 정하면, 에이전트가 이어받아 실제로 쓸 수 있는 서비스까지 완성해요.
@@ -18,7 +17,6 @@
 - name: AI Native Migration
   big: true
   client: [ktds]
-  client_note: 사내
   summary: 사내 시스템을 Microsoft Azure로 옮기는 일도 에이전트와 함께
   image: /images/w-migrate.jpg
   why: 서버만 옮긴다고 끝나지 않아요. 애플리케이션의 설정과 구조, 보안 요건까지 함께 살펴야 해서, 그 기준을 아는 에이전트 스킬부터 만들었어요.
@@ -66,7 +64,6 @@
   tech: [MCP, API Gateway, AI Gateway]
 - name: KT ds 해커톤 AgentOps
   client: [ktds]
-  client_note: 사내
   summary: 해커톤의 AI 활용을 실시간으로 보여 주는 플랫폼
   image: /images/c-hack.jpg
   flow: [사용량 수집, 프로젝트 평가, 하이라이트 중계]
@@ -78,8 +75,7 @@
   period: 2026.11 – 현재
   tech: [OpenTelemetry, ClickHouse]
 - name: AI Native 확산
-  client: [kt]
-  client_note: 그룹사
+  client: [ktds]
   summary: 더 많은 동료가 AI로 일하도록 돕는 활동
   image: /images/c-native.jpg
   flow: [공통 Agent, 거버넌스, 사내 강의]
@@ -92,7 +88,6 @@
   tech: [공통 Agent, AgentOps, Governance]
 - name: AI RISK Finder
   client: [ktds]
-  client_note: 사내
   summary: 제안서와 계약 문서의 위험 요소를 찾는 에이전트
   image: /images/c-risk.jpg
   flow: [문서 비교, 독소조항 검출, 리스크 정리]
