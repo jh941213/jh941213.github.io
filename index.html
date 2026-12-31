@@ -34,6 +34,19 @@ wide: true
 <section class="wrap" id="work">
   <h2>일에서는<br>이런 AI를 만들어요</h2>
   <p class="firm"><img src="/images/logo-ktds.png" alt="KT ds" width="89" height="37"><span>2024.05 – 현재</span></p>
+  {% assign cs = site.data.studio %}
+  <article class="flag">
+    <div class="flag-top">
+      <img src="/images/studio.jpg" alt="" width="1536" height="1024" loading="lazy">
+      <div><p class="flag-tag">대표 프로젝트</p><h3>Content Studio</h3><p>빅테크 서비스에 견줄 AI 콘텐츠 제품을<br>Azure 위에 직접 만들었어요</p></div>
+    </div>
+    <p class="flag-lead">{{ cs.lead }}</p>
+    <ul class="flag-numbers">{% for n in cs.numbers %}<li><b>{{ n.value }}</b>{{ n.label }}</li>{% endfor %}</ul>
+    <div class="flag-features">{% for f in cs.features %}<section><h4>{{ f.name }}</h4><p>{{ f.text }}</p></section>{% endfor %}</div>
+    <div class="flag-row"><h4>자료 하나로 만드는 15가지</h4><ul class="outputs">{% for o in cs.outputs %}<li>{{ o }}</li>{% endfor %}</ul></div>
+    <div class="flag-row"><h4>Azure Native 구조</h4><ul class="stack">{% for t in cs.stack %}<li><b>{{ t.name }}</b>{{ t.with }}</li>{% endfor %}</ul></div>
+    <div class="flag-row"><h4>맡은 일</h4><p>{{ cs.role }}<br>{{ cs.period }}</p></div>
+  </article>
   {% for p in site.data.work %}{% if p.big %}
   <article class="case">
     <img src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">

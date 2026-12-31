@@ -1,0 +1,27 @@
+lead: 문서와 웹 자료를 모아 두면, 근거를 찾아 답하고 발표 자료부터 웹페이지까지 만들어 줘요. NotebookLM형 경험에서 출발해, 업무에 바로 쓰는 결과물까지 닿도록 Azure 위에 직접 설계하고 개발했어요.
+numbers:
+  - { value: 15가지, label: 한 번의 자료 수집으로 만드는 결과물 }
+  - { value: 163종, label: 발표 자료 디자인 템플릿 }
+  - { value: Azure Native, label: "앱부터 데이터, 작업 처리까지 Azure에서 운영" }
+features:
+  - name: 근거를 보여 주는 채팅
+    text: 고른 자료에서만 답을 찾고 인용을 함께 보여 줘요. 답변 안에 계산기, 차트, 도식도 그려요.
+  - name: 자료를 모으는 Deep Research
+    text: 파일, 웹, YouTube, SNS까지 한곳에 모으고, 부족한 자료는 AI가 여러 단계로 조사해요.
+  - name: 대화로 만드는 진짜 PPTX
+    text: 에이전트가 의도를 묻고 개요를 제안해요. 완성된 자료는 PowerPoint에서 그대로 고칠 수 있어요.
+  - name: 양식을 살리는 문서 포크
+    text: 쓰던 PPTX, DOCX, PDF를 올리면 디자인은 그대로 두고 내용만 새 자료로 다시 써요.
+  - name: 움직이고 눌러 보는 콘텐츠
+    text: 움직이는 모션 슬라이드와 눌러 보며 읽는 웹페이지, 끌어서 고치는 시스템 구성도까지 만들어요.
+  - name: 다른 AI와 이어지는 MCP
+    text: 외부 AI 도구에서도 노트북의 자료를 찾고 결과물을 만들 수 있게 MCP 서버를 열었어요.
+outputs: [인포그래픽, 이미지 슬라이드, 슬라이드, 이미지 스튜디오, 마인드맵, 구성도, 사이트, 보고서, 플래시카드, 퀴즈, 팟캐스트, 데이터 표, 타임라인, 아이콘 팩, 문서 포크]
+stack:
+  - { name: 화면, with: "Next.js, React" }
+  - { name: API와 MCP, with: "FastAPI, Azure Container Apps" }
+  - { name: 비동기 작업, with: "Azure Storage Queue, Worker" }
+  - { name: AI, with: "Azure OpenAI, Document Intelligence" }
+  - { name: 데이터, with: "PostgreSQL, Redis, Blob Storage" }
+role: 제품 설계, 풀스택 개발, 운영
+period: 2026.01 – 현재
