@@ -2,7 +2,7 @@ lead: 문서와 웹 자료를 모아 두면 근거를 찾아 답하고, 발표 �
 numbers:
   - { value: 15가지, label: 한 번의 자료 수집으로 만드는 결과물 }
   - { value: 163종, label: 발표 자료 디자인 템플릿 }
-  - { value: Azure Native, label: "앱부터 데이터, 작업 처리까지 Azure에서 운영" }
+  - { value: Azure Native, label: Azure에서 만들고 운영하는 서비스 }
 features:
   - name: 근거를 보여 주는 채팅
     text: 고른 자료에서만 답을 찾고 인용을 함께 보여 줘요. 답변 안에 계산기, 차트, 도식도 그려요.
@@ -17,12 +17,7 @@ features:
   - name: 다른 AI와 이어지는 MCP
     text: 외부 AI 도구에서도 노트북의 자료를 찾고 결과물을 만들 수 있게 MCP 서버를 열었어요.
 outputs: [인포그래픽, 이미지 슬라이드, 슬라이드, 이미지 스튜디오, 마인드맵, 구성도, 사이트, 보고서, 플래시카드, 퀴즈, 팟캐스트, 데이터 표, 타임라인, 아이콘 팩, 문서 포크]
-stack:
-  - { name: 화면, with: [Next.js, React] }
-  - { name: API와 MCP, with: [FastAPI, MCP, Azure Container Apps] }
-  - { name: 비동기 작업, with: [Azure Storage Queue, Worker] }
-  - { name: AI, with: [Azure OpenAI, Document Intelligence] }
-  - { name: 데이터, with: [PostgreSQL, Redis, Blob Storage] }
+tech: [Azure, Next.js, React, FastAPI, MCP, PostgreSQL]
 role: 제품 설계, 풀스택 개발, 운영
 period: 2026.01 – 현재
 client: [kt, ktds]

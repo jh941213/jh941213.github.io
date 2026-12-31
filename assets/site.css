@@ -143,7 +143,6 @@ a.count:hover img { transform: translateY(-.5rem); }
 .tech { display: inline-flex; align-items: center; gap: .4rem; padding: .25rem .65rem; border-radius: .6rem; background: var(--g100); color: #333d4b; font-size: .9375rem; font-weight: 500; line-height: 1.5; white-space: nowrap; }
 .tech img { width: 1.1rem; height: 1.1rem; object-fit: contain; }
 .card .tech { background: #fff; }
-.stack .techs { margin-top: .5rem; }
 .links { display: flex; flex-wrap: wrap; gap: .5rem; }
 
 /* 대표 프로젝트 */
@@ -165,8 +164,6 @@ a.count:hover img { transform: translateY(-.5rem); }
 .flag-row { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1rem 2rem; padding: 1.75rem 0; border-bottom: 1px solid var(--g200); }
 .outputs { display: flex; flex-wrap: wrap; gap: .5rem; }
 .outputs li { padding: .3rem .85rem; border-radius: .7rem; background: var(--g100); color: #333d4b; font-weight: 500; }
-.stack { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; }
-.stack b { display: block; font-size: 1.0625rem; }
 .flag + .case { margin-top: 6.5rem; }
 
 /* 업무 사례: 큰 사례 */
@@ -380,8 +377,7 @@ dt:has(+ dd .clients) { align-self: center; }
   .flag-lead { margin-top: 2rem; text-align: left; text-wrap: wrap; }
   .flag-numbers { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; margin-top: 2rem; text-align: left; }
   .flag-features { grid-template-columns: minmax(0, 1fr); gap: .75rem; margin-top: 2.25rem; }
-  .flag-row, .stack { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
-  .stack { gap: 1.25rem; }
+  .flag-row { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
   .flag + .case { margin-top: 5rem; }
   .case { gap: 1.5rem; }
   .case + .case, .cards, .cards + .firm { margin-top: 5rem; }
