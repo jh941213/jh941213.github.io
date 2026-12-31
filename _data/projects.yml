@@ -25,6 +25,35 @@
     - 요청과 응답을 추적해 문제를 바로 찾을 수 있게 했어요
     - 편집자와 특수교사가 학습자료를 만드는 일을 도왔어요
   tech: [RAG, FastAPI, Langfuse]
+- name: 폴리 POLI
+  summary: 사이버 사기를 당했을 때 신고를 돕는 에이전트
+  image: /images/p-poli.jpg
+  result: 네이버클라우드 Pick
+  result_note: 카카오 사이드임팩트 본선 진출
+  role: 멀티에이전트 설계, 개발
+  period: "2025"
+  with: 포텐데이 × 네이버클라우드 해커톤
+  did:
+    - 당황한 피해자가 상황을 말하면 초기 진정서를 써 주는 서비스를 만들었어요
+    - 상담과 문서 작성을 나눠 맡는 멀티에이전트를 설계했어요
+    - 상황에 맞춰 바뀌는 프롬프트와 대화 요약으로 답변을 다듬었어요
+  tech: [Multi-Agent, HyperCLOVA X, FastAPI]
+- name: 말모말모
+  summary: 여섯 모자와 함께하는 AI 브레인스토밍
+  image: /images/p-malmo.jpg
+  result: 해커톤 3위
+  result_note: 네이버클라우드 공식 유튜브에 소개됐어요
+  role: AI 개발
+  period: "2024"
+  with: 포텐데이 × 네이버클라우드 해커톤
+  url: https://malmo.vercel.app/
+  url_label: 서비스 보기
+  video: https://www.youtube.com/watch?v=6_VXrumJwfQ
+  did:
+    - 여섯 모자 기법으로 아이디어를 여러 관점에서 살펴보는 챗봇을 만들었어요
+    - 모자마다 다른 성격이 드러나도록 HyperCLOVA X를 파인튜닝했어요
+    - 학습 데이터를 모으고 다듬는 파이프라인과 FastAPI 서버를 구축했어요
+  tech: [HyperCLOVA X, Fine-tuning, FastAPI]
 - name: 맥도날드 주문 에이전트
   summary: 말로 지시하면 화면을 보고 주문하는 에이전트
   image: /images/p-order.jpg

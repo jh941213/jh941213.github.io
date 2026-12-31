@@ -44,7 +44,7 @@ wide: true
     <ul class="flag-numbers">{% for n in cs.numbers %}<li><b>{{ n.value }}</b>{{ n.label }}</li>{% endfor %}</ul>
     <div class="flag-features">{% for f in cs.features %}<section><h4>{{ f.name }}</h4><p>{{ f.text }}</p></section>{% endfor %}</div>
     <div class="flag-row"><h4>자료 하나로 만드는 15가지</h4><ul class="outputs">{% for o in cs.outputs %}<li>{{ o }}</li>{% endfor %}</ul></div>
-    <div class="flag-row"><h4>Azure Native 구조</h4><ul class="stack">{% for t in cs.stack %}<li><b>{{ t.name }}</b>{{ t.with }}</li>{% endfor %}</ul></div>
+    <div class="flag-row"><h4>Azure Native 구조</h4><ul class="stack">{% for t in cs.stack %}<li><b>{{ t.name }}</b>{% include tech.html list=t.with %}</li>{% endfor %}</ul></div>
     <div class="flag-row"><h4>맡은 일</h4><p>{{ cs.role }}<br>{{ cs.period }}</p></div>
   </article>
   {% for p in site.data.work %}{% if p.big %}
@@ -53,7 +53,7 @@ wide: true
     <div class="case-intro"><h3>{{ p.name }}</h3><p class="summary">{{ p.summary }}</p><p class="why">{{ p.why }}</p></div>
     <ol class="flow">{% for f in p.flow %}<li><b>{{ f.step }}</b>{{ f.with }}</li>{% endfor %}</ol>
     <ul class="did">{% for d in p.did %}<li>{{ d }}</li>{% endfor %}</ul>
-    <dl><dt>역할</dt><dd>{{ p.role }}</dd><dt>기간</dt><dd>{{ p.period }}</dd><dt>기술</dt><dd>{{ p.tech | join: ", " }}</dd></dl>
+    <dl><dt>역할</dt><dd>{{ p.role }}</dd><dt>기간</dt><dd>{{ p.period }}</dd><dt>기술</dt><dd>{% include tech.html list=p.tech %}</dd></dl>
   </article>
   {% endif %}{% endfor %}
   <div class="cards">
@@ -75,7 +75,7 @@ wide: true
         <h3>{{ p.name }}</h3>
         <p class="summary">{{ p.summary }}</p>
         {% if p.result %}<p class="result"><b>{{ p.result }}</b>{{ p.result_note }}</p>{% endif %}
-        {% if p.url %}<p><a class="button weak" href="{{ p.url }}">코드 보기</a></p>{% endif %}
+        {% if p.url %}<p class="links"><a class="button weak" href="{{ p.url }}">{{ p.url_label | default: "코드 보기" }}</a>{% if p.video %}<a class="button weak" href="{{ p.video }}">소개 영상</a>{% endif %}</p>{% endif %}
       </div>
       <div>
         <ul class="did">{% for d in p.did %}<li>{{ d }}</li>{% endfor %}</ul>
@@ -83,7 +83,7 @@ wide: true
           <dt>역할</dt><dd>{{ p.role }}</dd>
           <dt>기간</dt><dd>{{ p.period }}</dd>
           <dt>함께한 곳</dt><dd>{{ p.with }}</dd>
-          <dt>기술</dt><dd>{{ p.tech | join: ", " }}</dd>
+          <dt>기술</dt><dd>{% include tech.html list=p.tech %}</dd>
         </dl>
       </div>
     </div>

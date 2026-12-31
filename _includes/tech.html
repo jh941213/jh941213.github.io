@@ -1,0 +1,1 @@
+<span class="techs">{% for t in include.list %}{% assign icon = site.data.tech[t] %}<span class="tech">{% if icon %}<img src="/images/tech/{{ icon }}.svg" alt="" width="18" height="18" loading="lazy">{% endif %}{{ t }}</span>{% endfor %}</span>

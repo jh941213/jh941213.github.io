@@ -18,10 +18,10 @@ features:
     text: 외부 AI 도구에서도 노트북의 자료를 찾고 결과물을 만들 수 있게 MCP 서버를 열었어요.
 outputs: [인포그래픽, 이미지 슬라이드, 슬라이드, 이미지 스튜디오, 마인드맵, 구성도, 사이트, 보고서, 플래시카드, 퀴즈, 팟캐스트, 데이터 표, 타임라인, 아이콘 팩, 문서 포크]
 stack:
-  - { name: 화면, with: "Next.js, React" }
-  - { name: API와 MCP, with: "FastAPI, Azure Container Apps" }
-  - { name: 비동기 작업, with: "Azure Storage Queue, Worker" }
-  - { name: AI, with: "Azure OpenAI, Document Intelligence" }
-  - { name: 데이터, with: "PostgreSQL, Redis, Blob Storage" }
+  - { name: 화면, with: [Next.js, React] }
+  - { name: API와 MCP, with: [FastAPI, MCP, Azure Container Apps] }
+  - { name: 비동기 작업, with: [Azure Storage Queue, Worker] }
+  - { name: AI, with: [Azure OpenAI, Document Intelligence] }
+  - { name: 데이터, with: [PostgreSQL, Redis, Blob Storage] }
 role: 제품 설계, 풀스택 개발, 운영
 period: 2026.01 – 현재

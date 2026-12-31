@@ -116,6 +116,14 @@ a.count:hover img { transform: translateY(-.5rem); }
 .flow b { display: block; margin-bottom: .2rem; font-size: 1.1875rem; }
 .flow li + li::before { content: ""; position: absolute; left: -.72rem; top: 50%; width: .5rem; height: .5rem; margin-top: -.3rem; border: solid var(--blue); border-width: .15rem .15rem 0 0; transform: rotate(45deg); }
 
+/* 기술 칩 */
+.techs { display: flex; flex-wrap: wrap; gap: .4rem; }
+.tech { display: inline-flex; align-items: center; gap: .4rem; padding: .25rem .65rem; border-radius: .6rem; background: var(--g100); color: #333d4b; font-size: .9375rem; font-weight: 500; line-height: 1.5; white-space: nowrap; }
+.tech img { width: 1.1rem; height: 1.1rem; object-fit: contain; }
+.card .tech { background: #fff; }
+.stack .techs { margin-top: .5rem; }
+.links { display: flex; flex-wrap: wrap; gap: .5rem; }
+
 /* 대표 프로젝트 */
 .flag { margin-top: 1.5rem; }
 .flag h4 { margin: 0; color: var(--ink); font-size: 1.1875rem; font-weight: 650; line-height: 1.5; letter-spacing: -.02em; }
@@ -135,7 +143,7 @@ a.count:hover img { transform: translateY(-.5rem); }
 .flag-row { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1rem 2rem; padding: 1.75rem 0; border-bottom: 1px solid var(--g200); }
 .outputs { display: flex; flex-wrap: wrap; gap: .5rem; }
 .outputs li { padding: .3rem .85rem; border-radius: .7rem; background: var(--g100); color: #333d4b; font-weight: 500; }
-.stack { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.1rem 1.5rem; }
+.stack { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; }
 .stack b { display: block; font-size: 1.0625rem; }
 .flag + .case { margin-top: 6.5rem; }
 
@@ -326,7 +334,8 @@ a.count:hover img { transform: translateY(-.5rem); }
   .flag-lead { margin-top: 2rem; text-align: left; text-wrap: wrap; }
   .flag-numbers { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; margin-top: 2rem; text-align: left; }
   .flag-features { grid-template-columns: minmax(0, 1fr); gap: .75rem; margin-top: 2.25rem; }
-  .flag-row { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+  .flag-row, .stack { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+  .stack { gap: 1.25rem; }
   .flag + .case { margin-top: 5rem; }
   .case { gap: 1.5rem; }
   .case + .case, .cards, .cards + .firm { margin-top: 5rem; }

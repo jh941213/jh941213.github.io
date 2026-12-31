@@ -1,0 +1,26 @@
+Azure: azure
+Azure AI Foundry: azure
+Azure Container Apps: azure
+Azure Storage Queue: azure
+Azure OpenAI: openai
+Document Intelligence: azure
+Blob Storage: azure
+OpenAI API: openai
+OpenAI Embedding: openai
+GPT API: openai
+FastAPI: fastapi
+React: react
+Next.js: nextjs
+PostgreSQL: postgresql
+Redis: redis
+OpenTelemetry: opentelemetry
+ClickHouse: clickhouse
+ClickHouse Cloud: clickhouse
+Grafana: grafana
+MCP: mcp
+LangGraph: langgraph
+LangChain: langchain
+Langfuse: langfuse
+Spring: spring
+RabbitMQ: rabbitmq
+Rust: rust
