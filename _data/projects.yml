@@ -40,7 +40,11 @@
   tech: [Multi-Agent, HyperCLOVA X, FastAPI]
 - name: 말모말모
   summary: 여섯 모자와 함께하는 AI 브레인스토밍
-  image: /images/p-malmo.jpg
+  shot: /images/malmo-site.jpg
+  shot_alt: 말모말모 서비스 첫 화면
+  youtube: 6_VXrumJwfQ
+  thumb: /images/malmo-video.jpg
+  youtube_title: 네이버클라우드 말모말모 소개 영상
   result: 해커톤 3등
   result_note: 네이버클라우드 공식 유튜브에 소개됐어요
   role: AI 개발
@@ -50,7 +54,7 @@
   url_label: 서비스 보기
   video: https://www.youtube.com/watch?v=6_VXrumJwfQ
   did:
-    - 여섯 모자 기법으로 아이디어를 여러 관점에서 살펴보는 챗봇을 만들었어요
+    - 강점, 위험, 감정, 확장, 시장, 요약을 맡은 여섯 모자가 함께 고민하는 챗봇을 만들었어요
     - 모자마다 다른 성격이 드러나도록 HyperCLOVA X를 파인튜닝했어요
     - 학습 데이터를 모으고 다듬는 파이프라인과 FastAPI 서버를 구축했어요
   tech: [HyperCLOVA X, Fine-tuning, FastAPI]

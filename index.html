@@ -38,7 +38,7 @@ wide: true
   <article class="flag">
     <div class="flag-top">
       <img src="/images/studio.jpg" alt="" width="1536" height="1024" loading="lazy">
-      <div><p class="flag-tag">대표 프로젝트</p><h3>Content Studio</h3><p>빅테크 서비스에 견줄 AI 콘텐츠 제품을<br>Azure 위에 직접 만들었어요</p></div>
+      <div><p class="flag-tag">대표 프로젝트</p><h3>Content Studio</h3><p>흩어진 자료를 완성된 콘텐츠로,<br>Azure 위에 처음부터 직접 만들었어요</p></div>
     </div>
     <p class="flag-lead">{{ cs.lead }}</p>
     <ul class="flag-numbers">{% for n in cs.numbers %}<li><b>{{ n.value }}</b>{{ n.label }}</li>{% endfor %}</ul>
@@ -69,7 +69,10 @@ wide: true
   <h2>회사 밖에서도<br>계속 만들어요</h2>
   {% for p in site.data.projects %}
   <article class="project">
-    <img class="project-cover" src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">
+    {% if p.youtube %}<div class="media">
+      <a href="{{ p.url }}"><img src="{{ p.shot }}" alt="{{ p.shot_alt }}" width="1440" height="810" loading="lazy"></a>
+      <a class="video" href="{{ p.video }}" data-id="{{ p.youtube }}" title="{{ p.youtube_title }}"><img src="{{ p.thumb }}" alt="{{ p.youtube_title }}" width="1280" height="720" loading="lazy"><span aria-hidden="true"></span></a>
+    </div>{% else %}<img class="project-cover" src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">{% endif %}
     <div class="project-body">
       <div>
         <h3>{{ p.name }}</h3>
@@ -130,3 +133,17 @@ wide: true
     <li><a href="https://www.linkedin.com/in/kjh941213/"><span>LinkedIn</span><b>kjh941213</b></a></li>
   </ul>
 </section>
+<script>
+// 영상 표지를 누르면 그 자리에서 재생. 스크립트가 없으면 유튜브로 이동
+document.querySelectorAll('.video').forEach((link) => link.addEventListener('click', (event) => {
+  event.preventDefault();
+  const frame = document.createElement('iframe');
+  frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.id}?autoplay=1`;
+  frame.title = link.title;
+  frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  frame.referrerPolicy = 'strict-origin-when-cross-origin';
+  frame.allowFullscreen = true;
+  link.replaceWith(frame);
+  frame.focus();
+}));
+</script>
