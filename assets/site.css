@@ -1,3 +1,8 @@
+/* 제목 Paperlogy, 본문 Wanted Sans, 글 본문 마루부리, 로고와 기간 Bricolage Grotesque */
+@font-face { font-family: "Paperlogy"; font-weight: 700; font-display: swap; src: url(fonts/Paperlogy-Bold.woff2) format("woff2"); }
+@font-face { font-family: "Paperlogy"; font-weight: 800; font-display: swap; src: url(fonts/Paperlogy-ExtraBold.woff2) format("woff2"); }
+@font-face { font-family: "MaruBuri"; font-weight: 400; font-display: swap; src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2) format("woff2"); }
+@font-face { font-family: "MaruBuri"; font-weight: 700; font-display: swap; src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2) format("woff2"); }
 /* 회색 단계와 파랑 하나. 파랑은 행동과 핵심 숫자에만 사용 */
 :root {
   color-scheme: light;
@@ -9,6 +14,9 @@
   --g600: #6b7684;
   --g700: #4e5968;
   --ink: #191f28;
+  --display: "Paperlogy", "Wanted Sans Variable", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --latin: "Bricolage Grotesque", "Wanted Sans Variable", "Apple SD Gothic Neo", sans-serif;
+  --serif: "MaruBuri", "Apple SD Gothic Neo", "Malgun Gothic", serif;
   --side: max(1.5rem, calc((100vw - 68rem) / 2));
 }
 * { box-sizing: border-box; min-width: 0; }
@@ -27,7 +35,8 @@ body {
 h1, h2, h3, p, ul { margin: 0; }
 ul { padding: 0; list-style: none; }
 h1, h2, h3, b { color: var(--ink); }
-h1, h2, h3 { font-weight: 650; letter-spacing: -.02em; }
+h1, h2, h3, .lead-talk h4, .count b, .result b, .flag-numbers b, .featured strong, .article strong { font-family: var(--display); font-weight: 700; letter-spacing: -.02em; }
+h1, h2 { font-weight: 800; }
 h2 { font-size: clamp(2.125rem, 4.6vw, 3rem); line-height: 1.32; }
 h3 { font-size: 1.25rem; line-height: 1.5; }
 em, i { font-style: normal; }
@@ -324,6 +333,10 @@ dt:has(+ dd .clients) { align-self: center; }
 .post-nav a:not(.button) { color: var(--ink); font-weight: 600; text-decoration: none; }
 .post-nav span { display: block; color: var(--g600); font-size: .9375rem; font-weight: 400; }
 
+.site-name, .firm span, .when { font-family: var(--latin); }
+.prose { font-family: var(--serif); letter-spacing: -.005em; }
+.prose h2, .prose h3 { font-family: var(--display); }
+
 @media (max-width: 64rem) {
   .podium { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .podium img { width: 52%; }
@@ -385,6 +398,7 @@ dt:has(+ dd .clients) { align-self: center; }
   .talks-title { padding-top: 2.5rem; }
   .talks article, .talks .lead-talk, .talks .half, .talks.compact article { grid-column: auto; }
   .talks.compact article { gap: 1rem; padding: .75rem; }
+  .orgs { gap: .5rem .7rem; }
   .compact .orgs { width: 6.5rem; min-height: 6rem; padding: .6rem; gap: .5rem; }
   .talks article { min-height: 0; padding: 1.4rem; }
   .talks:not(.compact) h4 { margin-top: 1.1rem; }
