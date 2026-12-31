@@ -26,38 +26,35 @@ wide: true
     <div><img src="/images/logo-ktds.png" width="92" height="41" alt="KT ds"><p>Applied AI Engineer<br>2024.05 – 현재</p></div>
     <div><img src="/images/logo-wiznet.svg" width="166" height="56" alt="WIZnet"><p>AI Engineer<br>2023.05 – 2024.05</p></div>
   </article>
-  <a class="count" href="#awards"><b>수상</b><span>대상, CEO 표창, 우승</span><em>보러 가기</em><img src="/images/trophy.webp" alt="" width="700" height="700"></a>
-  <a class="count" href="#talks"><b>발표와 나눔</b><span>연사, 심사, 멘토링</span><em>보러 가기</em><img src="/images/mega.webp" alt="" width="700" height="700"></a>
+  <a class="count" href="#awards"><b>성과 보러 가기</b><em></em><img src="/images/trophy.webp" alt="" width="700" height="700"></a>
+  <a class="count" href="#talks"><b>발표 보러 가기</b><em></em><img src="/images/mega.webp" alt="" width="700" height="700"></a>
   <article class="count crew"><span>지금 활동 중</span><b>Codex Community<br>Korea Crew</b><img src="/images/team.webp" alt="" width="1000" height="1000"></article>
 </section>
 
 <section class="wrap" id="work">
   <h2>일에서는<br>이런 AI를 만들어요</h2>
-  {% for p in site.data.work %}
-  <article class="project">
-    <img class="project-cover" src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">
-    <div class="project-body">
+  {% for p in site.data.work %}{% if p.big %}
+  <article class="case">
+    <img src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">
+    <div class="case-intro"><h3>{{ p.name }}</h3><p class="summary">{{ p.summary }}</p><p class="why">{{ p.why }}</p></div>
+    <ol class="flow">{% for f in p.flow %}<li><b>{{ f.step }}</b>{{ f.with }}</li>{% endfor %}</ol>
+    <ul class="did">{% for d in p.did %}<li>{{ d }}</li>{% endfor %}</ul>
+    <dl><dt>역할</dt><dd>{{ p.role }}</dd><dt>기간</dt><dd>{{ p.period }}</dd><dt>기술</dt><dd>{{ p.tech | join: ", " }}</dd></dl>
+  </article>
+  {% endif %}{% endfor %}
+  <div class="cards">
+    {% for p in site.data.work %}{% unless p.big %}
+    <article class="card">
+      <img src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">
       <div>
         <h3>{{ p.name }}</h3>
         <p class="summary">{{ p.summary }}</p>
-        <p class="why">{{ p.why }}</p>
-      </div>
-      <div>
+        <ol class="path">{% for f in p.flow %}<li>{{ f }}</li>{% endfor %}</ol>
         <ul class="did">{% for d in p.did %}<li>{{ d }}</li>{% endfor %}</ul>
-        <dl>
-          <dt>역할</dt><dd>{{ p.role }}</dd>
-          <dt>기간</dt><dd>{{ p.period }}</dd>
-          <dt>기술</dt><dd>{{ p.tech | join: ", " }}</dd>
-        </dl>
+        <dl><dt>역할</dt><dd>{{ p.role }}</dd><dt>기간</dt><dd>{{ p.period }}</dd><dt>기술</dt><dd>{{ p.tech | join: ", " }}</dd></dl>
       </div>
-    </div>
-    <ol class="flow">{% for f in p.flow %}<li><b>{{ f.step }}</b>{{ f.with }}</li>{% endfor %}</ol>
-  </article>
-  {% endfor %}
-  <div class="skills">
-    <article><img src="/images/team.webp" alt="" width="1000" height="1000" loading="lazy"><h3>Multi-Agent</h3><p>여러 에이전트가 역할을 나누고 MCP 도구를 연결해 함께 일하게 했어요.</p></article>
-    <article><img src="/images/fin.webp" alt="" width="700" height="700" loading="lazy"><h3>금융권 AI 플랫폼</h3><p>사용자 SDK, 메시지 처리, 피처스토어 API와 프롬프트 관리 기능을 개발했어요.</p></article>
-    <article><img src="/images/risk.webp" alt="" width="1000" height="1000" loading="lazy"><h3>AI RISK Finder</h3><p>위험 요소를 찾아 주는 AI Agent를 개발했어요.</p></article>
+    </article>
+    {% endunless %}{% endfor %}
   </div>
 </section>
 
@@ -87,10 +84,15 @@ wide: true
   {% endfor %}
 </section>
 
-<section class="wrap split" id="awards">
-  <h2>좋은 결과도<br>있었어요</h2>
-  <ul class="list">{% for a in site.data.awards %}<li><span><b>{{ a.prize }}</b>{{ a.name }}</span><em>{{ a.year }}</em></li>{% endfor %}</ul>
-</section>
+<section class="gray" id="awards"><div class="wrap">
+  <h2>한 걸음씩 쌓인<br>기분 좋은 결과</h2>
+  <div class="podium">{% for a in site.data.awards %}{% if a.top %}
+    <article><img src="{{ a.image }}" alt="" width="700" height="700" loading="lazy"><span class="chip blue">{{ a.year }}</span><h3>{{ a.prize }}</h3><p>{{ a.name }}</p></article>{% endif %}{% endfor %}
+  </div>
+  <ul class="others">{% for a in site.data.awards %}{% unless a.top %}
+    <li><b>{{ a.prize }}</b><span>{{ a.name }}</span><em>{{ a.year }}</em></li>{% endunless %}{% endfor %}
+  </ul>
+</div></section>
 
 <section id="talks">
   <div class="stage">

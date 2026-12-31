@@ -1,6 +1,6 @@
-- { year: 2026, prize: 대상, name: KT AID-X 해커톤 Pro-code 부문, top: true }
-- { year: 2025, prize: CEO 표창, name: KT ds, top: true }
-- { year: 2023, prize: 우승, name: Kaggle 차량 분류 챌린지, top: true }
+- { year: 2026, prize: 대상, name: KT AID-X 해커톤 Pro-code 부문, top: true, image: /images/trophy.webp }
+- { year: 2025, prize: CEO 표창, name: KT ds, top: true, image: /images/a-plaque.webp }
+- { year: 2023, prize: 우승, name: Kaggle 차량 분류 챌린지, top: true, image: /images/a-medal.webp }
 - { year: 2025, prize: Naver Cloud Pick, name: PotenDay × HyperCLOVA X 해커톤 }
 - { year: 2025, prize: Finalist, name: 카카오재단 Side Impact }
 - { year: 2025, prize: 입상, name: KT ds 아이디어톤 결선 }
