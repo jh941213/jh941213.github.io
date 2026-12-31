@@ -12,7 +12,7 @@ openai-mark: { name: "OpenAI", w: 46, h: 46 }
 skku: { name: "성균관대학교", w: 46, h: 46 }
 kangwon: { name: "강원대학교", w: 108, h: 21 }
 dddseoul: { name: "DDDSeoul", w: 66, h: 35 }
-modulabs: { name: "모두의연구소", w: 46, h: 46 }
+modulabs: { name: "모두의연구소", w: 54, h: 34 }
 pseudolab: { name: "가짜연구소", w: 46, h: 46 }
 kt: { name: "KT", w: 53, h: 43 }
 ktds: { name: "KT ds", w: 75, h: 30 }
