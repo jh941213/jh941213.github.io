@@ -1,0 +1,20 @@
+- year: 2026
+  rows:
+    - { role: 연사, name: Codex는 대규모 코드를 어떻게 이해하는가, org: "Elastic × AWS × OpenAI" }
+    - { role: 연사, name: Microsoft Build 2026 After Party, org: Microsoft }
+    - { role: 연사, name: 컨텍스트 인덱스 현행화하기, org: "가짜연구소 × 엘라스틱서치" }
+    - { role: 패널, name: CTO·기술 리더 대상 리더십 살롱, org: "Coupang × OpenAI" }
+    - { role: 심사, name: "Codex × AWS 대학생 해커톤", org: "OpenAI × AWS" }
+    - { role: 심사, name: "Codex × AWS Exchange 해커톤", org: "OpenAI × AWS" }
+- year: 2025
+  rows:
+    - { role: 메인 연사, name: 트렌드에 올라타 나만의 파도로 활용하기, org: PseudoCon }
+    - { role: 연사, name: 커뮤니티를 통해 개발자로 성장하는 법, org: LabConf }
+    - { role: 연사, name: Microsoft 기술 세션, org: DDDSeoul }
+    - { role: 패널, name: "RAG 프로젝트는 왜 실패하는가?", org: goorm }
+    - { role: 멘토, name: HackSeoul 글로벌 해커톤, org: "AngelHack × Coupang" }
+- year: 2024
+  rows:
+    - { role: 연사, name: HyperCLOVA 합성데이터 기반 챗봇 강화, org: Naver Cloud }
+    - { role: 멘토, name: 부스트클래스 2기 AI 엔지니어 과정, org: NAVER Connect }
+    - { role: 기여, name: PyTorch 한국어 문서 번역, org: OSSCA }

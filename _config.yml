@@ -1,0 +1,16 @@
+title: kdb.log
+tagline: 김재현, Applied AI Engineer
+description: AI 시스템을 만들고, 실험하고, 운영하며 남기는 기록
+url: https://jh941213.github.io
+lang: ko
+timezone: Asia/Seoul
+author:
+  name: 김재현
+  url: https://github.com/jh941213
+permalink: /blog/:title/
+plugins:
+  - jekyll-seo-tag
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+exclude: [README.md, vendor]
