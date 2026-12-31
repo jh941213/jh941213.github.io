@@ -1,0 +1,21 @@
+- name: Forum Chatbot
+  summary: 개발자 포럼의 질문에 답하는 챗봇
+  image: /images/z-forum.jpg
+  flow: [문서 검색, 답변 생성, 품질 개선]
+  did:
+    - LangChain으로 RAG 파이프라인을 구축했어요
+    - 포럼 응답 품질을 40% 개선했어요
+    - LLM API를 연동하고 Open LLM 파인튜닝을 실험했어요
+  role: LLM 제품 개발
+  period: 2023.05 – 2023.11
+  tech: [LangChain, RAG, Fine-tuning]
+- name: 기술지원 Chatbot
+  summary: 코드와 제품 문서를 찾아 주는 사내 챗봇
+  image: /images/z-support.jpg
+  flow: [임베딩, 벡터 검색, 질의응답]
+  did:
+    - 코드와 제품 문서에 묻고 답하는 챗봇을 구축했어요
+    - OpenAI Embedding과 Vector DB로 검색을 만들었어요
+  role: 사내 AI 서비스 개발
+  period: 2023.11 – 2024.03
+  tech: [GPT API, OpenAI Embedding, Vector DB]

@@ -1,0 +1,20 @@
+- name: Agent is all you need
+  summary: 실전 에이전트를 함께 만드는 스터디
+  image: /images/g-study.jpg
+  flow: [연구, 구축, 공유]
+  did:
+    - 실전 에이전트 구축 트랙을 이끌었어요
+    - 에이전트 연구·개발 스터디 팀을 운영했어요
+  role: 빌더, 리더
+  period: 2025
+  with: 가짜연구소 10기
+- name: FOMO
+  summary: 빠르게 바뀌는 AI 흐름을 함께 읽는 연구 모임
+  image: /images/g-trend.jpg
+  flow: [트렌드 리서치, 하네스 연구, 공유]
+  did:
+    - 하네스 엔지니어링 연구를 이끌고 있어요
+    - AI 트렌드 리서치를 함께 하고 있어요
+  role: 빌더, 리더
+  period: 2026
+  with: 가짜연구소 12기

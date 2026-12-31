@@ -127,6 +127,12 @@ a.count:hover img { transform: translateY(-.5rem); }
 .case dt, .card dt { color: var(--g600); }
 .case dd, .card dd { margin: 0; color: var(--ink); font-weight: 500; }
 
+.firm { display: flex; align-items: center; gap: .9rem; margin: 3.5rem 0 0; color: var(--g600); }
+.firm img { width: auto; height: 1.5rem; }
+.firm + .case { margin-top: 1.5rem; }
+.cards + .firm { margin-top: 6.5rem; }
+.firm + .cards { margin-top: 1.5rem; }
+
 /* 업무 사례: 카드 */
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 6.5rem; }
 .card { display: flex; flex-direction: column; overflow: hidden; border-radius: 1.75rem; background: var(--g100); }
@@ -142,10 +148,10 @@ a.count:hover img { transform: translateY(-.5rem); }
 .card dl { margin-top: auto; padding-top: 1.25rem; border-top: 1px solid var(--g200); }
 
 /* 수상 */
-.podium { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-top: 3.5rem; }
-.podium article { padding: 1.5rem 2rem 2.25rem; border-radius: 2rem; background: #fff; }
-.podium img { display: block; width: 62%; height: auto; margin: 0 auto .75rem; }
-.podium h3 { margin-top: .6rem; font-size: 1.75rem; }
+.podium { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; margin-top: 3.5rem; }
+.podium article { padding: 1.25rem 1.5rem 1.75rem; border-radius: 2rem; background: #fff; }
+.podium img { display: block; width: 76%; height: auto; margin: 0 auto .75rem; }
+.podium h3 { margin-top: .6rem; font-size: 1.5rem; }
 .others { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 4rem; margin-top: 2.5rem; }
 .others li { display: grid; grid-template-columns: 9rem minmax(0, 1fr) auto; gap: 0 1rem; align-items: baseline; padding: 1rem 0; border-bottom: 1px solid var(--g200); }
 .others b { font-size: 1.0625rem; font-weight: 600; }
@@ -246,6 +252,10 @@ a.count:hover img { transform: translateY(-.5rem); }
 .post-nav a:not(.button) { color: var(--ink); font-weight: 600; text-decoration: none; }
 .post-nav span { display: block; color: var(--g600); font-size: .9375rem; font-weight: 400; }
 
+@media (max-width: 64rem) {
+  .podium { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .podium img { width: 52%; }
+}
 @media (max-width: 52rem) {
   .bento, .project-body, .case, .cards, .podium, .others, .split { grid-template-columns: minmax(0, 1fr); }
   .hero { height: min(46rem, 185vw); min-height: 0; margin: 0 .5rem .5rem; padding: 2.75rem 1.25rem 0; border-radius: 1.75rem; }
@@ -279,7 +289,8 @@ a.count:hover img { transform: translateY(-.5rem); }
   .project-cover { aspect-ratio: 4 / 3; border-radius: 1.5rem; }
   .project + .project { margin-top: 5rem; }
   .case { gap: 1.5rem; }
-  .case + .case, .cards { margin-top: 5rem; }
+  .case + .case, .cards, .cards + .firm { margin-top: 5rem; }
+  .firm + .cards { margin-top: 1.5rem; }
   .card > div { padding: 1.5rem; }
   .podium { gap: .75rem; }
   .podium article { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 0 1.25rem; align-items: center; padding: 1rem 1.25rem; border-radius: 1.5rem; }

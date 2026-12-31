@@ -1,3 +1,20 @@
+- name: AI Native Migration
+  big: true
+  summary: 사내 시스템을 Microsoft Azure로 옮기는 일도 에이전트와 함께
+  image: /images/w-migrate.jpg
+  why: 서버만 옮긴다고 끝나지 않아요. 애플리케이션의 설정과 구조, 보안 요건까지 함께 살펴야 해서, 그 기준을 아는 에이전트 스킬부터 만들었어요.
+  flow:
+    - { step: 기준 정리, with: "표준 구성, 보안 요구사항" }
+    - { step: 스킬 개발, with: "마이그레이션 전용 Agent Skills" }
+    - { step: 전환, with: "인프라와 애플리케이션" }
+    - { step: 개선, with: "설정, 구조, 보안" }
+  did:
+    - 여러 사내 시스템을 Azure로 전환하는 프로젝트를 수행하고 있어요
+    - 기존 Azure Skills에 표준 구성과 보안 요구사항을 더한 전용 AI Agent Skills를 개발했어요
+    - 인프라뿐 아니라 애플리케이션의 설정과 구조까지 개선했어요
+  role: 설계, 개발
+  period: 2026.12 – 현재
+  tech: [Azure, AI Agent Skills, Cloud Migration]
 - name: AgentOps 플랫폼
   big: true
   summary: 에이전트가 무슨 일을 하는지 보고, 재고, 고치는 플랫폼
@@ -12,6 +29,7 @@
     - 에이전트와 모델 호출을 따라가는 Tracing SDK를 개발했어요
     - 로그, 메트릭, 분산 트레이스를 한곳에서 보는 관측 아키텍처를 설계했어요
     - Copilot과 Claude Code의 사용 현황과 토큰 사용량을 모아 분석했어요
+    - 에이전트 플랫폼의 Ops 환경을 설계하고 구축해 운영하고 있어요
   role: 아키텍처 설계, 플랫폼 개발
   period: 2026.01 – 현재
   tech: [OpenTelemetry, ClickHouse, Loki, Grafana, Tempo, Mimir, MCP]
@@ -42,7 +60,7 @@
   role: 플랫폼 개발
   period: 2026.01 – 현재
   tech: [MCP, API Gateway, AI Gateway]
-- name: 해커톤 AgentOps
+- name: KT ds 해커톤 AgentOps
   summary: 해커톤의 AI 활용을 실시간으로 보여 주는 플랫폼
   image: /images/c-hack.jpg
   flow: [사용량 수집, 프로젝트 평가, 하이라이트 중계]
@@ -53,6 +71,28 @@
   role: 기술 총괄
   period: 2026.11 – 현재
   tech: [OpenTelemetry, ClickHouse]
+- name: Kode:harness
+  summary: 에이전트가 일하는 규칙과 도구를 갖춘 하네스
+  image: /images/c-harness.jpg
+  flow: [규칙 설계, 거버넌스, 스킬·플러그인]
+  did:
+    - BMAD 기반의 엔터프라이즈용 하네스를 설계했어요
+    - 에이전트를 안전하게 쓰기 위한 거버넌스를 세웠어요
+    - 하네스에서 쓰는 스킬과 플러그인을 개발했어요
+  role: 설계, 개발
+  period: 2026.08 – 현재
+  tech: [BMAD, Agent Skills, Plugin]
+- name: AI Native 확산
+  summary: 더 많은 동료가 AI로 일하도록 돕는 활동
+  image: /images/c-native.jpg
+  flow: [공통 Agent, 거버넌스, 사내 강의]
+  did:
+    - 여러 조직이 함께 쓰는 공통 Agent를 개발했어요
+    - AI를 잘, 안전하게 쓰기 위한 기준을 만들고 알렸어요
+    - 사내 공인강사 SSAM으로 AI를 가르치고 있어요
+  role: 개발, 사내 강사
+  period: 2026.01 – 현재
+  tech: [공통 Agent, AgentOps, Governance]
 - name: AI RISK Finder
   summary: 제안서와 계약 문서의 위험 요소를 찾는 에이전트
   image: /images/c-risk.jpg
@@ -101,8 +141,8 @@
   image: /images/c-bank.jpg
   flow: [SDK, 메시지 처리, 메타데이터 관리]
   did:
-    - 사용자 SDK와 RabbitMQ 컨슈머, API 로깅을 개발했어요
-    - FastAPI로 피처스토어 API를 만들었어요
+    - 사용자 SDK와 RabbitMQ 컨슈머, 배치·동기화 로직을 개발했어요
+    - FastAPI로 피처스토어와 메타데이터 수집 API를 만들었어요
     - Spring으로 프롬프트 메타관리 기능을 구현했어요
   role: 백엔드 개발
   period: 2024.11 – 2025.05
@@ -113,7 +153,7 @@
   flow: [객체 탐지, 이미지 분류, 등급 판별]
   did:
     - 외관을 살펴 등급을 매기는 분석 파이프라인을 개발했어요
-    - 사내 우수 Use Case로 발표했어요
+    - 사내 우수 Use Case로 발표하고 후속 사업화 검토로 이어졌어요
   role: 컴퓨터비전 PoC
   period: 2024.06 – 2024.08
   tech: [Object Detection, Classification]

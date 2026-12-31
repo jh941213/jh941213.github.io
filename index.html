@@ -33,6 +33,7 @@ wide: true
 
 <section class="wrap" id="work">
   <h2>일에서는<br>이런 AI를 만들어요</h2>
+  <p class="firm"><img src="/images/logo-ktds.png" alt="KT ds" width="92" height="41"><span>2024.05 – 현재</span></p>
   {% for p in site.data.work %}{% if p.big %}
   <article class="case">
     <img src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">
@@ -44,18 +45,11 @@ wide: true
   {% endif %}{% endfor %}
   <div class="cards">
     {% for p in site.data.work %}{% unless p.big %}
-    <article class="card">
-      <img src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">
-      <div>
-        <h3>{{ p.name }}</h3>
-        <p class="summary">{{ p.summary }}</p>
-        <ol class="path">{% for f in p.flow %}<li>{{ f }}</li>{% endfor %}</ol>
-        <ul class="did">{% for d in p.did %}<li>{{ d }}</li>{% endfor %}</ul>
-        <dl><dt>역할</dt><dd>{{ p.role }}</dd><dt>기간</dt><dd>{{ p.period }}</dd><dt>기술</dt><dd>{{ p.tech | join: ", " }}</dd></dl>
-      </div>
-    </article>
+    {% include card.html p=p %}
     {% endunless %}{% endfor %}
   </div>
+  <p class="firm"><img src="/images/logo-wiznet.svg" alt="WIZnet" width="166" height="56"><span>2023.05 – 2024.05</span></p>
+  <div class="cards">{% for p in site.data.wiznet %}{% include card.html p=p %}{% endfor %}</div>
 </section>
 
 <section class="wrap" id="projects">
@@ -82,6 +76,7 @@ wide: true
     </div>
   </article>
   {% endfor %}
+  <div class="cards">{% for p in site.data.community %}{% include card.html p=p %}{% endfor %}</div>
 </section>
 
 <section class="gray" id="awards"><div class="wrap">

@@ -18,11 +18,12 @@
   result_note: 팀이 줄인 번안글 제작 시간
   role: LLM 백엔드 엔지니어
   period: 2024.10 – 2025.03
-  with: B-Peach LAB · 카카오임팩트
+  with: B-Peach LAB · 카카오임팩트 테크포임팩트 LAB 1기
   did:
     - LLM RAG 파이프라인과 FastAPI 백엔드를 구축했어요
     - 모델 호출이 실패하면 다른 리전으로 넘어가게 했어요
     - 요청과 응답을 추적해 문제를 바로 찾을 수 있게 했어요
+    - 편집자와 특수교사가 학습자료를 만드는 일을 도왔어요
   tech: [RAG, FastAPI, Langfuse]
 - name: 맥도날드 주문 에이전트
   summary: 말로 지시하면 화면을 보고 주문하는 에이전트
@@ -47,5 +48,5 @@
   did:
     - 금융정보, 시장분석, Supervisor 에이전트를 설계했어요
     - 시세·뉴스·차트 분석에 RAG 검색을 결합했어요
-    - 멀티에이전트 백엔드를 오픈소스로 공개했어요
+    - FastAPI로 멀티에이전트 백엔드를 구축해 오픈소스로 공개했어요
   tech: [LangGraph, RAG, FastAPI]
