@@ -16,11 +16,11 @@ tags: [2026Retrospective, AIEngineer, AgenticAI, HarnessEngineering, AgentOps, L
 ## 숫자로 돌아보는 2026년
 
 - **Total Tokens: 151,337,070,053**
-- **Total Cost: $92,850.61**
+- **Total Cost: 약 $100,000**
 - **Active Days: 246**
 {: .figures}
 
-올해 집계된 AI 사용량은 약 1,513억 토큰, 비용으로는 약 9만 2천 달러다. Enterprise 환경과 온프레미스 오픈 모델 사용량은 포함되지 않았다.
+올해 집계된 AI 사용량은 약 1,513억 토큰, 비용으로는 약 10만 달러다. Enterprise 환경과 온프레미스 오픈 모델 사용량은 포함되지 않았다.
 
 단순히 많은 토큰을 소비했다는 의미보다는 다양한 모델과 Agent, 개발 도구를 직접 사용하고 비교하며 실험한 시간의 기록에 가깝다.
 
