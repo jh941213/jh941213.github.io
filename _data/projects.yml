@@ -1,0 +1,53 @@
+- name: Campus War
+  summary: 대학 연합 해커톤을 실시간으로 중계하는 플랫폼
+  image: /images/p-campus.jpg
+  result: 2만 2천여 건
+  result_note: 리허설에서 분석한 7개 모델의 응답
+  role: 플랫폼 설계·개발
+  period: 2026.12 – 현재
+  with: Codex Community Korea × OpenAI Student Collective
+  did:
+    - ClickHouse 후원을 직접 유치하고 실시간 중계 플랫폼을 만들었어요
+    - Windows·macOS용 수집기를 Rust로 개발해 팀별, 모델별 사용량을 모았어요
+    - 익명화한 지표만으로 5분마다 어울리는 중계 해설을 고르게 했어요
+  tech: [Rust, ClickHouse Cloud, OpenAI API]
+- name: 피치서가
+  summary: 느린학습자를 위한 쉬운 글 번안기
+  image: /images/p-peach.jpg
+  result: 하루 → 1분
+  result_note: 팀이 줄인 번안글 제작 시간
+  role: LLM 백엔드 엔지니어
+  period: 2024.10 – 2025.03
+  with: B-Peach LAB · 카카오임팩트
+  did:
+    - LLM RAG 파이프라인과 FastAPI 백엔드를 구축했어요
+    - 모델 호출이 실패하면 다른 리전으로 넘어가게 했어요
+    - 요청과 응답을 추적해 문제를 바로 찾을 수 있게 했어요
+  tech: [RAG, FastAPI, Langfuse]
+- name: 맥도날드 주문 에이전트
+  summary: 말로 지시하면 화면을 보고 주문하는 에이전트
+  image: /images/p-order.jpg
+  result: 후속 PoC 의뢰
+  result_note: 시연을 본 AWS로부터
+  role: 빌더, 리더
+  period: 2025.09 – 2025.12
+  with: 가짜연구소 11기
+  did:
+    - 주문 앱을 조작하는 GUI·키오스크 에이전트를 설계했어요
+    - 화면 인식부터 추론, 동작 실행까지 하나로 이었어요
+    - 직접 써 볼 수 있는 시연 서비스를 만들었어요
+  tech: [GUI Agent, FastAPI, React]
+- name: Stockelper
+  summary: 시세와 뉴스, 차트를 함께 살피는 금융 에이전트
+  image: /images/p-stock.jpg
+  result: 오픈소스 공개
+  result_note: 한국투자증권 후원 프로젝트
+  role: 멀티에이전트 설계, 백엔드
+  period: 2024 – 2025
+  with: 가짜연구소 9기
+  url: https://github.com/jh941213/multiagent_backend
+  did:
+    - 금융정보, 시장분석, Supervisor 에이전트를 설계했어요
+    - 시세·뉴스·차트 분석에 RAG 검색을 결합했어요
+    - 멀티에이전트 백엔드를 오픈소스로 공개했어요
+  tech: [LangGraph, RAG, FastAPI]

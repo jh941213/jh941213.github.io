@@ -32,40 +32,39 @@ wide: true
   <article class="count"><span>가짜연구소</span><b>빌더, 리더</b><img src="/images/team.webp" alt="" width="1000" height="1000"></article>
 </section>
 
-<section class="wrap" id="work">
-  <h2>만들고, 지켜보고,<br>더 낫게 고쳐요</h2>
-
-  <article class="scene">
-    <div><p class="topic">AgentOps</p><h3>에이전트가 뭘 하는지<br>한눈에 보이게</h3><p>로그와 토큰, 호출 흐름을 모아서 추적하고 분석해요. 어디서 느려졌고 어디서 틀렸는지 바로 찾을 수 있어요.</p><p class="tech">OpenTelemetry, ClickHouse, Grafana</p></div>
-    <div class="stage"><img src="/images/ops.webp" alt="" width="1000" height="1000" loading="lazy"></div>
+<section class="wrap" id="projects">
+  <h2>직접 만든<br>프로젝트예요</h2>
+  {% for p in site.data.projects %}
+  <article class="project">
+    <img class="project-cover" src="{{ p.image }}" alt="" width="1600" height="900" loading="lazy">
+    <div class="project-body">
+      <div>
+        <h3>{{ p.name }}</h3>
+        <p class="summary">{{ p.summary }}</p>
+        <p class="result"><b>{{ p.result }}</b>{{ p.result_note }}</p>
+        {% if p.url %}<p><a class="button weak" href="{{ p.url }}">코드 보기</a></p>{% endif %}
+      </div>
+      <div>
+        <ul class="did">{% for d in p.did %}<li>{{ d }}</li>{% endfor %}</ul>
+        <dl>
+          <dt>역할</dt><dd>{{ p.role }}</dd>
+          <dt>기간</dt><dd>{{ p.period }}</dd>
+          <dt>함께한 곳</dt><dd>{{ p.with }}</dd>
+          <dt>기술</dt><dd>{{ p.tech | join: ", " }}</dd>
+        </dl>
+      </div>
+    </div>
   </article>
-
-  <article class="scene flip">
-    <div><p class="topic">Multi-Agent</p><h3>혼자 다 하지 않고<br>나눠서 함께</h3><p>에이전트마다 역할을 정하고 필요한 도구를 연결해요. 복잡한 일도 작은 일로 나눠 끝까지 해내요.</p><p class="tech">LangGraph, MCP</p></div>
-    <div class="stage"><img src="/images/team.webp" alt="" width="1000" height="1000" loading="lazy"></div>
-  </article>
-
-  <article class="scene">
-    <div><p class="topic">문서와 콘텐츠 AI</p><h3>긴 문서는<br>AI가 먼저 읽어요</h3><p>궁금한 것을 물으면 문서에서 근거를 찾아 답해요. 요약하고, 새로운 콘텐츠로도 바꿔 줘요.</p><p class="tech">RAG, FastAPI</p></div>
-    <div class="stage"><img src="/images/docs.webp" alt="" width="1000" height="1000" loading="lazy"></div>
-  </article>
-
-  <div class="pair">
-    <article><div><h3>AI RISK Finder</h3><p>위험 요소를 찾아 주는 AI Agent를 개발했어요.</p></div><img src="/images/risk.webp" alt="" width="1000" height="1000" loading="lazy"></article>
-    <article><div><h3>음성 AI</h3><p>말을 글로 옮기고 핵심만 정리해요.</p></div><img src="/images/voice.webp" alt="" width="1000" height="1000" loading="lazy"></article>
-  </div>
+  {% endfor %}
 </section>
 
-<section class="gray" id="side"><div class="wrap">
-  <h2>회사 밖에서도<br>계속 만들어요</h2>
-  <div class="numbers">
-    <article><p class="big">2만 2천여 건</p><p>리허설에서 분석한 7개 모델의 응답</p><h3>Campus War: AI Game Build</h3><p>대학 연합 해커톤을 실시간으로 중계하는 플랫폼이에요. ClickHouse 후원을 직접 유치했고, 수집기는 Rust로 만들었어요.</p><p class="meta">Codex Community Korea × OpenAI Student Collective, 2026</p></article>
-    <article><p class="big">하루에서 1분으로</p><p>팀이 줄인 쉬운 글 제작 시간</p><h3>피치서가 쉬운 글 번안기</h3><p>느린학습자가 복잡한 정보를 이해하도록 돕는 서비스예요. RAG 파이프라인과 백엔드를 맡았어요.</p><p class="meta">B-Peach LAB · 카카오임팩트, 2024 – 2025</p></article>
-  </div>
-  <div class="rows">
-    <div><h3>맥도날드 주문 에이전트</h3><p>말로 지시하면 화면을 보고 주문해요. 시연 후 AWS로부터 후속 PoC 의뢰를 받았어요.</p><p class="meta">가짜연구소 11기, 2025</p></div>
-    <div><h3><a href="https://github.com/jh941213/multiagent_backend">Stockelper</a></h3><p>시세와 뉴스, 차트를 함께 살피는 금융 멀티에이전트예요. 백엔드는 오픈소스로 공개했어요.</p><p class="meta">가짜연구소 9기, 2024 – 2025</p></div>
-    <div><h3>에이전트 스터디 리딩</h3><p>실전 에이전트 구축 트랙과 AI 트렌드 연구 모임을 이끌었어요.</p><p class="meta">가짜연구소 10기 · 12기, 2025 – 2026</p></div>
+<section class="gray" id="work"><div class="wrap">
+  <h2>일에서는<br>이런 AI를 만들어요</h2>
+  <div class="skills">
+    <article><h3>AgentOps</h3><p>에이전트의 로그와 토큰, 호출 흐름을 모아 한눈에 보이게 해요.</p><img src="/images/ops.webp" alt="" width="1000" height="1000" loading="lazy"></article>
+    <article><h3>Multi-Agent</h3><p>역할을 나누고 도구를 연결해 복잡한 일도 끝까지 해내게 해요.</p><img src="/images/team.webp" alt="" width="1000" height="1000" loading="lazy"></article>
+    <article><h3>문서와 콘텐츠 AI</h3><p>긴 문서를 먼저 읽고 근거를 찾아 답하고, 새 콘텐츠로 바꿔요.</p><img src="/images/docs.webp" alt="" width="1000" height="1000" loading="lazy"></article>
+    <article><h3>AI RISK Finder</h3><p>위험 요소를 찾아 주는 AI Agent를 개발했어요.</p><img src="/images/risk.webp" alt="" width="1000" height="1000" loading="lazy"></article>
   </div>
 </div></section>
 
