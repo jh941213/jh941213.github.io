@@ -163,7 +163,7 @@ a.count:hover img { transform: translateY(-.5rem); }
 .case .summary { color: var(--ink); font-size: 1.25rem; font-weight: 600; line-height: 1.55; }
 .case .flow { grid-column: 1 / -1; margin: 0; }
 .case .did, .case dl { align-self: start; }
-.case dl, .card dl { display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); gap: .45rem 1rem; margin: 0; font-size: 1rem; }
+.case dl, .card dl { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: .45rem 1rem; margin: 0; font-size: 1rem; }
 .case dt, .card dt { color: var(--g600); }
 .case dd, .card dd { margin: 0; color: var(--ink); font-weight: 500; }
 

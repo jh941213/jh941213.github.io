@@ -25,3 +25,4 @@ stack:
   - { name: 데이터, with: [PostgreSQL, Redis, Blob Storage] }
 role: 제품 설계, 풀스택 개발, 운영
 period: 2026.01 – 현재
+client: KT ds (사내)
