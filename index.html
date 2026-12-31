@@ -17,7 +17,6 @@ wide: true
   </div>
 </section>
 
-{% assign shared = 0 %}{% for y in site.data.talks %}{% for r in y.rows %}{% unless r.role == "기여" %}{% assign shared = shared | plus: 1 %}{% endunless %}{% endfor %}{% endfor %}
 <section class="wrap bento" id="about">
   <article class="story">
     <h2>만드는 걸 좋아하던 아이가<br>지금은 AI를 만들어요</h2>
@@ -27,8 +26,8 @@ wide: true
     <div><img src="/images/logo-ktds.png" width="92" height="41" alt="KT ds"><p>Applied AI Engineer<br>2024.05 – 현재</p></div>
     <div><img src="/images/logo-wiznet.svg" width="166" height="56" alt="WIZnet"><p>AI Engineer<br>2023.05 – 2024.05</p></div>
   </article>
-  <a class="count" href="#awards"><span>수상</span><b>{{ site.data.awards.size }}번</b><img src="/images/trophy.webp" alt="" width="700" height="700"></a>
-  <a class="count" href="#talks"><span>발표, 심사, 멘토링</span><b>{{ shared }}번</b><img src="/images/mega.webp" alt="" width="700" height="700"></a>
+  <a class="count" href="#awards"><b>수상</b><span>대상, CEO 표창, 우승</span><em>보러 가기</em><img src="/images/trophy.webp" alt="" width="700" height="700"></a>
+  <a class="count" href="#talks"><b>발표와 나눔</b><span>연사, 심사, 멘토링</span><em>보러 가기</em><img src="/images/mega.webp" alt="" width="700" height="700"></a>
   <article class="count crew"><span>지금 활동 중</span><b>Codex Community<br>Korea Crew</b><img src="/images/team.webp" alt="" width="1000" height="1000"></article>
 </section>
 
