@@ -28,6 +28,8 @@
 - name: 맥도날드 주문 에이전트
   summary: 말로 지시하면 화면을 보고 주문하는 에이전트
   image: /images/p-order.jpg
+  result: 후속 PoC 의뢰
+  result_note: 시연을 본 AWS로부터
   role: 빌더, 리더
   period: 2025.09 – 2025.12
   with: 가짜연구소 11기

@@ -103,6 +103,38 @@
   role: Agent 개발
   period: 2026.01 – 현재
   tech: [AI Agent, RAG]
+- name: SecurityAI
+  summary: 스스로 최신 상태를 지키는 보안 지식 서비스
+  image: /images/c-security.jpg
+  flow: [지식 갱신, Wiki 정리, 질의응답]
+  did:
+    - 보안 지식을 최신으로 유지하는 Wiki 기반 파이프라인을 개발했어요
+    - 갱신된 지식을 챗봇에 연결해 바로 답하게 했어요
+    - 대화를 바탕으로 지식과 답변이 나아지는 구조를 설계했어요
+  role: 설계, 개발
+  period: 2026.06 – 2026.08
+  tech: [LLM Wiki, Self-Evolving Chat]
+- name: AI Meeting
+  summary: 회의를 듣고 적고 정리해 주는 회의록 앱
+  image: /images/c-meeting.jpg
+  flow: [음성 전사, 핵심 요약, 메모]
+  did:
+    - Azure Native 기반 회의록 앱의 기획과 개발에 참여했어요
+    - 업무에 맞춘 전사(STT)와 요약 기능을 갖춘 메모 앱을 개발했어요
+  role: 기획, 개발
+  period: 2025.10 – 2026.08
+  tech: [Azure, STT, LLM 요약]
+- name: Works AI+
+  summary: 업무 도구와 이어진 사내 대화형 AI
+  image: /images/c-works.jpg
+  flow: [대화, 역할 분담, 도구 실행]
+  did:
+    - 여러 에이전트가 나눠 일하는 Multi-Agent 기능을 개발했어요
+    - MCP로 업무 도구를 연결했어요
+    - Azure AI Foundry와 Copilot 기술을 지원했어요
+  role: Agent 개발, 기술 지원
+  period: 2025.05 – 2025.12
+  tech: [Multi-Agent, MCP, Azure AI Foundry]
 - name: DevAI SWEP
   summary: 분석부터 테스트까지 돕는 개발 자동화 플랫폼
   image: /images/c-dev.jpg
