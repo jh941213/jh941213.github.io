@@ -1,30 +1,30 @@
 - title: 발표와 오픈소스
   rows:
-    - { year: 2026, role: 연사, size: lead-talk, name: Codex는 대규모 코드를 어떻게 이해하는가, org: "Elastic × AWS × OpenAI", logos: [elastic.svg, aws.svg, openai.svg] }
-    - { year: 2026, role: 연사, name: 엔터프라이즈 환경에서 하네스 엔지니어링, org: Microsoft Build 2026 After Party, logos: [microsoft.svg] }
-    - { year: 2026, role: 연사, size: half, name: 컨텍스트 인덱스 현행화하기, org: "Context Engineering Meetup, 가짜연구소 × Elastic", logos: [pseudolab.png, elastic.svg] }
-    - { year: 2025, role: 메인 연사, size: half, name: 트렌드에 올라타 나만의 파도로 활용하기, org: "PseudoCon 2025, 가짜연구소", logos: [pseudolab.png] }
-    - { year: 2026, role: 패널, name: CTO·기술 리더 대상 리더십 살롱, org: "Coupang × OpenAI", logos: [coupang.svg, openai.svg] }
+    - { year: 2026, role: 연사, size: lead-talk, name: Codex는 대규모 코드를 어떻게 이해하는가, org: "Elastic × AWS × OpenAI", logos: [elastic, aws, openai] }
+    - { year: 2026, role: 연사, name: 엔터프라이즈 환경에서 하네스 엔지니어링, org: Microsoft Build 2026 After Party, logos: [microsoft] }
+    - { year: 2026, role: 연사, size: half, name: 컨텍스트 인덱스 현행화하기, org: "Context Engineering Meetup, 가짜연구소 × Elastic", logos: [pseudolab, elastic] }
+    - { year: 2025, role: 메인 연사, size: half, name: 트렌드에 올라타 나만의 파도로 활용하기, org: "PseudoCon 2025, 가짜연구소", logos: [pseudolab] }
+    - { year: 2026, role: 패널, name: CTO·기술 리더 대상 리더십 살롱, org: "Coupang × OpenAI", logos: [coupang, openai] }
     - { year: 2025, role: 연사, name: 커뮤니티를 통해 개발자로 성장하는 법, org: LabConf 2025, mark: LabConf }
-    - { year: 2025, role: 연사, name: Microsoft 기술 세션, org: DDDSeoul 2025, logos: [dddseoul.png, microsoft.svg] }
+    - { year: 2025, role: 연사, name: "Microsoft AI 기술은 첨이라서..", org: "DDDSeoul 2025, Microsoft 기술 세션", logos: [dddseoul, microsoft] }
     - { year: 2025, role: 패널, name: "RAG 프로젝트는 왜 실패하는가?", org: goorm 패널 토크, mark: goorm }
-    - { year: 2024, role: 연사, name: HyperCLOVA 합성데이터 기반 챗봇 강화, org: "NCUC Meetup 2024, Naver Cloud", logos: [naver.svg] }
-    - { year: 2024, role: 기여, name: PyTorch 한국어 문서 번역, org: OSSCA, logos: [pytorch.svg] }
+    - { year: 2024, role: 연사, name: HyperCLOVA 합성데이터 기반 챗봇 강화, org: "NCUC Meetup 2024, Naver Cloud", logos: [naver] }
+    - { year: 2024, role: 기여, name: PyTorch 한국어 문서 번역, org: OSSCA, logos: [pytorch] }
 - title: 해커톤 운영과 심사, 멘토링
   compact: true
   rows:
-    - { year: 2026, role: 기술총괄 운영, name: "OpenAI × 서울대 Student 해커톤", org: "OpenAI × 서울대학교", logos: [snu.svg] }
-    - { year: 2026, role: 운영진, name: DevDay Community Hackathon Seoul, org: 커뮤니티 해커톤, logos: [openai.svg] }
-    - { year: 2026, role: 심사, name: "Codex × AWS 대학생 해커톤", org: "OpenAI × AWS", logos: [aws.svg] }
-    - { year: 2026, role: 심사, name: "Codex × AWS Exchange 해커톤", org: "OpenAI × AWS", logos: [aws.svg] }
-    - { year: 2026, role: 기술 멘토, name: POSTECH 구룡포 AI 해커톤, org: "AI, FDE, Harness Engineering", logos: [postech.svg], result: 멘토링 팀 우승 }
-    - { year: 2025, role: Expert Mentor, name: HackSeoul 글로벌 해커톤, org: "AngelHack × Coupang", logos: [coupang.svg] }
+    - { year: 2026, role: 기술 운영, name: "OpenAI × Codex Community Korea × OpenAI Student Collective 해커톤", org: "해커톤 중계 수집기 운영", logos: [openai] }
+    - { year: 2026, role: 운영진, name: DevDay Community Hackathon Seoul, org: 커뮤니티 해커톤, logos: [openai] }
+    - { year: 2026, role: 심사, name: "Codex × AWS 대학생 해커톤", org: "OpenAI × AWS", logos: [openai-mark, aws] }
+    - { year: 2026, role: 심사, name: "Codex × AWS Exchange 해커톤", org: "OpenAI × AWS", logos: [openai-mark, aws] }
+    - { year: 2026, role: 기술 멘토, name: POSTECH 구룡포 AI 해커톤, org: "AI, FDE, Harness Engineering", logos: [postech], result: 멘토링 팀 우승 }
+    - { year: 2025, role: Expert Mentor, name: HackSeoul 글로벌 해커톤, org: "AngelHack × Coupang", logos: [coupang] }
 - title: 교육과 멘토링
   compact: true
   rows:
-    - { year: 2026, role: 멘토, name: AI Agent 자동화 부트캠프, org: 동국대학교, logos: [dongguk.svg] }
-    - { year: 2026, role: 기술 멘토, name: "X+AI·SW 융합 프로젝트", org: "강원대학교 × 데이콘, AI 서비스 기획과 개발", logos: [kangwon.png] }
-    - { year: "2024, 2025", role: 기술 멘토, name: "AI·MLOps 캡스톤 프로젝트", org: "성균관대학교 × 대한상공회의소", logos: [skku.svg], result: 지도 팀 3위 }
-    - { year: "2025 – 2026", role: "빌더, 트랙 리더", name: "AI Agent·Harness Engineering 트랙", org: "가짜연구소 10·11·12기", logos: [pseudolab.png] }
-    - { year: 2024, role: 코치, name: 부스트클래스 AI 엔지니어 기초 다지기, org: "네이버 커넥트재단, 코드 리뷰와 멘토링", logos: [naver.svg] }
-    - { year: "2023 – 2024", role: 코딩 코치, name: "부스트코스 Data Science·AI 코칭스터디", org: "모두의연구소 × 네이버 커넥트재단, 총 5회", logos: [modulabs.png] }
+    - { year: 2026, role: 멘토, name: AI Agent 자동화 부트캠프, org: 동국대학교, logos: [dongguk] }
+    - { year: 2026, role: 기술 멘토, name: "X+AI·SW 융합 프로젝트", org: "강원대학교 × 데이콘, AI 서비스 기획과 개발", logos: [kangwon] }
+    - { year: "2024, 2025", role: 기술 멘토, name: "AI·MLOps 캡스톤 프로젝트", org: "성균관대학교 × 대한상공회의소", logos: [skku], result: 지도 팀 3위 }
+    - { year: "2025 – 2026", role: "빌더, 트랙 리더", name: "AI Agent·Harness Engineering 트랙", org: "가짜연구소 10·11·12기", logos: [pseudolab] }
+    - { year: 2024, role: 코치, name: 부스트클래스 AI 엔지니어 기초 다지기, org: "네이버 커넥트재단, 코드 리뷰와 멘토링", logos: [connect] }
+    - { year: "2023 – 2024", role: 코딩 코치, name: "부스트코스 Data Science·AI 코칭스터디", org: "모두의연구소 × 네이버 커넥트재단, 총 5회", logos: [modulabs] }

@@ -1,0 +1,20 @@
+elastic: { name: "Elastic", w: 100, h: 34 }
+microsoft: { name: "Microsoft", w: 103, h: 22 }
+pytorch: { name: "PyTorch", w: 102, h: 34 }
+coupang: { name: "Coupang", w: 101, h: 23 }
+naver: { name: "NAVER", w: 92, h: 18 }
+connect: { name: "NAVER Connect", w: 124, h: 10 }
+dongguk: { name: "동국대학교", w: 46, h: 46 }
+postech: { name: "POSTECH", w: 46, h: 46 }
+aws: { name: "AWS", w: 57, h: 34 }
+openai: { name: "OpenAI", w: 105, h: 22 }
+openai-mark: { name: "OpenAI", w: 46, h: 46 }
+skku: { name: "성균관대학교", w: 46, h: 46 }
+kangwon: { name: "강원대학교", w: 108, h: 21 }
+dddseoul: { name: "DDDSeoul", w: 66, h: 35 }
+modulabs: { name: "모두의연구소", w: 46, h: 46 }
+pseudolab: { name: "가짜연구소", w: 46, h: 46 }
+kt: { name: "KT", w: 53, h: 43 }
+ktds: { name: "KT ds", w: 75, h: 30 }
+ktmns: { name: "KT m&s", w: 89, h: 26 }
+shinhan: { name: "신한은행", w: 92, h: 22 }

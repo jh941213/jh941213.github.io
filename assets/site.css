@@ -182,7 +182,7 @@ a.count:hover img { transform: translateY(-.5rem); }
 .card > div { display: flex; flex: 1; flex-direction: column; padding: 1.75rem 2rem 2rem; }
 .card h3 { font-size: 1.5rem; }
 .clients { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
-.clients img { box-sizing: border-box; width: auto; height: 2.25rem; padding: .5rem .8rem; border: 1px solid #e5e8eb; border-radius: .7rem; background: #fff; }
+.clients img { box-sizing: content-box; width: auto; height: 1.35rem; padding: .55rem .85rem; border: 1px solid #e5e8eb; border-radius: .75rem; background: #fff; }
 dt:has(+ dd .clients) { align-self: center; }
 .clients small { margin-left: .15rem; color: var(--g600); font-size: .9375rem; }
 .card .summary { margin-top: .15rem; font-size: 1.0625rem; }
@@ -220,10 +220,9 @@ dt:has(+ dd .clients) { align-self: center; }
 .talks article { grid-column: span 2; display: flex; flex-direction: column; min-height: 15.5rem; padding: 1.75rem; border-radius: 1.5rem; background: #f3f7fc; transition: transform .2s, background .2s; }
 .talks article:hover { transform: translateY(-.25rem); background: #eaf2fc; }
 .talks article > div { display: flex; flex: 1; flex-direction: column; }
-.orgs { display: flex; align-items: center; gap: .5rem; }
-.orgs img, .orgs b { display: grid; place-items: center; box-sizing: border-box; width: 3.5rem; height: 3.5rem; padding: .7rem; border-radius: 1rem; background: #fff; object-fit: contain; }
-.orgs b { width: auto; padding-inline: 1rem; font-size: 1.0625rem; letter-spacing: -.03em; }
-.orgs img[src*="coupang"], .orgs img[src*="naver"], .orgs img[src*="dddseoul"] { padding: .35rem; }
+.orgs { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; min-height: 3rem; }
+.orgs img { flex: none; width: calc(var(--w) * 1px); height: auto; }
+.orgs b { font-size: 1.625rem; font-weight: 750; letter-spacing: -.045em; line-height: 1; }
 .talks h4 { color: var(--ink); margin: 1.4rem 0 .3rem; font-size: 1.25rem; line-height: 1.45; text-wrap: pretty; }
 .org { color: var(--g600); font-size: .9688rem; }
 .when { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; margin-top: auto; padding-top: 1.25rem; color: var(--g600); font-size: .9375rem; font-variant-numeric: tabular-nums; }
@@ -233,10 +232,14 @@ dt:has(+ dd .clients) { align-self: center; }
 .talks .lead-talk { grid-column: span 4; background: linear-gradient(115deg, #dcebff, #eee9ff 60%, #ffeee4); }
 .talks .lead-talk:hover { background: linear-gradient(115deg, #d3e6ff, #e8e2ff 60%, #ffe8db); }
 .when em { padding: .15rem .6rem; border-radius: 1rem; background: #dcebff; color: var(--blue-dark); font-size: .875rem; font-style: normal; font-weight: 650; }
-.talks.compact article { grid-column: span 3; flex-direction: row; gap: 1.25rem; min-height: 0; padding: 1.5rem; }
-.compact .orgs { flex: none; align-self: flex-start; }
+.talks.compact article { grid-column: span 3; flex-direction: row; gap: 1.5rem; min-height: 0; padding: 1rem; }
+.compact .orgs { flex: none; flex-wrap: nowrap; justify-content: center; gap: .75rem; width: 9.5rem; min-height: 6.5rem; padding: .75rem; border-radius: 1rem; background: #fff; }
+.compact .orgs img { flex: 0 1 auto; max-width: 100%; }
+.compact .orgs img:only-child { width: calc(var(--w) * 1.12px); }
+.compact .orgs img:only-child[height="46"] { width: calc(var(--w) * 1.55px); }
+.talks.compact article > div { justify-content: center; }
 .compact h4 { margin: 0 0 .2rem; font-size: 1.125rem; }
-.compact .when { padding-top: .7rem; }
+.compact .when { margin-top: 0; padding-top: .5rem; }
 .lead-talk h4 { font-size: clamp(1.375rem, 2.6vw, 1.875rem); }
 
 /* 제목은 왼쪽, 목록은 오른쪽 */
@@ -381,7 +384,8 @@ dt:has(+ dd .clients) { align-self: center; }
   .talks { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
   .talks-title { padding-top: 2.5rem; }
   .talks article, .talks .lead-talk, .talks .half, .talks.compact article { grid-column: auto; }
-  .talks.compact article { gap: 1rem; padding: 1.25rem; }
+  .talks.compact article { gap: 1rem; padding: .75rem; }
+  .compact .orgs { width: 6.5rem; min-height: 6rem; padding: .6rem; gap: .5rem; }
   .talks article { min-height: 0; padding: 1.4rem; }
   .talks:not(.compact) h4 { margin-top: 1.1rem; }
 }

@@ -23,7 +23,7 @@ wide: true
     <p>제가 만든 기술이 모두와 공유되고 연결되어 더 큰 가치를 만들 때 가장 보람을 느껴요. 동료들과 솔직하게 이야기하며 함께 성장하는 것을 좋아해요. 작곡, 공예, 조향까지 다양한 경험을 했어요.</p>
   </article>
   <article class="jobs">
-    <div><img src="/images/logo-ktds.png" width="89" height="37" alt="KT ds"><p>Applied AI Engineer<br>2024.05 – 현재</p></div>
+    <div><img src="/images/logos/ktds.webp" width="89" height="37" alt="KT ds"><p>Applied AI Engineer<br>2024.05 – 현재</p></div>
     <div><img src="/images/logo-wiznet.svg" width="166" height="56" alt="WIZnet"><p>AI Engineer<br>2023.05 – 2024.05</p></div>
   </article>
   <a class="count" href="#awards"><b>성과 보러 가기</b><em></em><img src="/images/trophy.webp" alt="" width="700" height="700"></a>
@@ -33,7 +33,7 @@ wide: true
 
 <section class="wrap" id="work">
   <h2>일에서는<br>이런 AI를 만들어요</h2>
-  <p class="firm"><img src="/images/logo-ktds.png" alt="KT ds" width="89" height="37"><span>2024.05 – 현재</span></p>
+  <p class="firm"><img src="/images/logos/ktds.webp" alt="KT ds" width="89" height="37"><span>2024.05 – 현재</span></p>
   {% assign cs = site.data.studio %}
   <article class="flag">
     <div class="flag-top">
@@ -116,7 +116,7 @@ wide: true
   <div class="talks{% if g.compact %} compact{% endif %}">
     {% for r in g.rows %}
     <article{% if r.size %} class="{{ r.size }}"{% endif %}>
-      <p class="orgs">{% for l in r.logos %}<img src="/images/org/{{ l }}" alt="" loading="lazy">{% endfor %}{% if r.mark %}<b>{{ r.mark }}</b>{% endif %}</p>
+      <p class="orgs">{% for l in r.logos %}{% assign g2 = site.data.logos[l] %}<img src="/images/logos/{{ l }}.webp" alt="" width="{{ g2.w }}" height="{{ g2.h }}" style="--w:{{ g2.w }}" loading="lazy">{% endfor %}{% if r.mark %}<b>{{ r.mark }}</b>{% endif %}</p>
       <div>
         <h4>{{ r.name }}</h4>
         <p class="org">{{ r.org }}</p>
